@@ -1,0 +1,186 @@
+\section{Exact values and rigidity on long rectangles}\label{sec:long}
+We prove Theorem~\ref{th:tall}. All graph restrictions below are to
+closed subrectangles, translated to put their southwest corner at zero.
+A half-turn followed by reversing every edge will be denoted by a star.
+It preserves path counts and square-freeness.
+
+\subsection{Two possible first moves}
+We say that a word is open at a corner when the indicated edges
+exist, without requiring continuation. If \(\EE\NN\) is open then
+\(\NN\EE\) is forbidden. The paths split by prefixes \(\EE,\NN\NN\).
+If \(\EE\NN\) is closed they split by \(\NN,\EE\EE\). In particular
+for positive dimensions
+\begin{equation}\label{eq:two-step}
+ \Lambda(i,j)\le
+ \max\{\Lambda(i-1,j)+\Lambda(i,j-2),\
+       \Lambda(i,j-1)+\Lambda(i-2,j)\}.
+\end{equation}
+A prefix that cannot fit contributes zero. The two subrectangles in a
+branch may overlap. Their independent maxima give upper bounds.
+
+Let \(f_0=0,f_1=1,f_{i+2}=f_{i+1}+f_i\). Define arrays by
+\[
+ R_0(0)=1,\qquad R_i(0)=f_i\ (i>0),\qquad S_i(0)=f_{i+1}.
+\]
+Here \(S_i(r)\) is a rectangle bound, distinct from the square sum
+in Section~\ref{sec:lower}.
+For \(X=R,S\), set \(X_i(r)=X_{i-1}(r)+X_i(r-1)\) at \(r\ge1\).
+As before all negative subscripts mean zero. This Pascal rule holds
+also for \(F,J\). Define \(C=R-F,\ U=S-J\). At a common argument \(r\),
+\begin{equation}\label{eq:RS}
+\begin{aligned}
+ S_i&=R_i+S_{i-2},& J_i&=F_i+J_{i-2},\\
+ C_i&=F_{i-3}+C_{i-1}+C_{i-2},& U_i&=C_i+U_{i-2},\\
+ S_i&=F_i+C_{i+1},&
+ C_i&=\sum_{\ell=3}^{i} f_{\ell-2} F_{i-\ell}.
+\end{aligned}
+\end{equation}
+The first five identities hold at \(r=0\) and propagate by Pascal's
+rule, with \(C_1=0\) handling the shift at \(i=0\).
+Substitution into the recurrence for \(C\) gives the final sum.
+Thus \(C,U\ge0\) and both vanish for \(i\le2\).
+We also have, for \(r\ge1\),
+\begin{equation}\label{eq:slack}
+ R_i(r)=S_i(r-1)+R_{i-2}(r)+P_i(r),\qquad
+ P_i(r)=\begin{cases}
+ {\bf1}_{i=1},&r=1,\\
+ F_{i-1}(r-2),&r\ge2.
+ \end{cases}
+\end{equation}
+Indeed \(R_i(1)=f_{i+2}\) gives the first case. At \(r=2\) the
+difference on the left after subtracting the first two terms on the
+right is one for \(i>0\), zero for \(i=0\). Thereafter it follows Pascal's rule.
+
+\begin{lemma}\label{lem:rough}
+The count on a square-free graph of width \(i\) is at most \(R_i(r)\)
+at height \(2r\), and at most \(S_i(r)\) at height \(2r+1\).
+\end{lemma}
+\begin{proof}
+On an axis the count is at most one. At height one the possible
+positions for the sole north step are nonconsecutive, giving at most
+\(1+\lfloor i/2\rfloor=J_i(0)\). Induct on the sum of the dimensions.
+The \(\EE,\NN\NN\) branch uses Pascal's rule. For \(\NN,\EE\EE\)
+use \eqref{eq:RS} at odd height and \eqref{eq:slack} at even height.
+\end{proof}
+
+\subsection{The even-height comparison}
+For \(i\ge1,\ r\ge2i\) we claim that
+\begin{equation}\label{eq:PC}
+                        P_i(r)>2C_i(r).
+\end{equation}
+This is immediate up to width two. Otherwise \(3F_{\ell-1}(r)\le
+F_\ell(r)\) for \(1\le\ell\le i\). By \eqref{eq:RS} and induction in
+width,
+\[
+ C_i\le F_{i-3}+2F_{i-4}+2F_{i-5}
+ \le(17/9)F_{i-3}\le2F_{i-3}.
+\]
+The identity \((i-1)(i-2)P_i(r)=r(r-1)F_{i-3}(r)\) proves the claim.
+If \(\EE\NN\) is closed, the second branch in Lemma~\ref{lem:rough}
+therefore gives \(N(G)+C_i(r)<F_i(r)\). The same conclusion holds
+if \(\EE\NN\) is open but \(\NN\NN\) is closed, since we then lose
+\(R_i(r-1)\ge P_i(r)\) from the first branch.
+
+Write \(G_E,G_V\) for deletion of the leftmost column or the bottom
+two rows. For even height \(2r\) use a potential \(X_G(i,r,t)\)
+that only inspects the first \(t\) pairs of rows. Set it to zero if
+any argument is zero. Otherwise set
+\[
+ X_G(i,r,t)=
+ \begin{cases}
+ C_i(r), &\EE\NN\text{ closed},\\
+ X_{G_E}(i-1,r,t)+X_{G_V}(i,r-1,t-1), &\EE\NN\text{ open}.
+ \end{cases}
+\]
+The potential is nonnegative and at most \(C_i(r)\) by induction.
+For arguments smaller than the dimensions displayed for \(G\), take
+the indicated rectangle with the \emph{same origin}. Then for \(i,r>0\)
+\begin{align}
+ X_G(i-1,r,t)+X_G(i,r-1,t)&\le X_G(i,r,t),\label{eq:super}\\
+ N(G)&\le F_i(r)+X_G(i,r,r).\label{eq:initial}
+\end{align}
+For \eqref{eq:super}, induct on \(i+r\). The case \(t=0\) is immediate.
+At a closed turn use the bound by \(C\) and Pascal's rule.
+At an open turn expand both smaller potentials. A zero boundary
+term can be bounded by zero, interpreting out-of-range child terms as
+zero. Group the two terms with origin shifted by \(\EE\), and separately
+the two shifted by \(\NN\NN\). Apply the induction hypothesis to each
+pair, with budgets \(t,t-1\), respectively. When the new width or
+half-height is zero its entire pair vanishes. This proves \eqref{eq:super}.
+For \eqref{eq:initial} use Lemma~\ref{lem:rough} at a closed turn and
+induct by the first branch at an open one. The bound is immediate on axes.
+
+\begin{lemma}[Two ends]\label{lem:twoends}
+If \(t+z=r\), \(t,z\ge0\) and \(2i\le z+1\), then
+\begin{equation}\label{eq:pay}
+ N(G)+X_G(i,r,t)\le F_i(r)+X_{G^*}(i,r,z).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Induct on \(i+r\). At \(t=0\) apply \eqref{eq:initial} in reverse.
+Width zero is immediate. Otherwise \(r\ge z+1\ge2i\).
+A closed \(\EE\NN\) gives strict inequality by \eqref{eq:PC}.
+At an open turn use the first branch. Apply induction with budgets
+\((t,z)\) to \(G_E\) and \((t-1,z)\) to \(G_V\). In reverse both
+rectangles have the same origin. Their right-hand potentials merge
+by \eqref{eq:super}, and their \(F\)'s merge by Pascal's rule.
+The inequality is strict if \(\NN\NN\) is closed, again by \eqref{eq:PC}.
+\end{proof}
+
+Suppose \(4m\le s+2\). Choose \(t+z=s\) with each summand at least
+\(2m-1\). Add \eqref{eq:pay} and its reverse with \(t,z\) interchanged.
+The potentials cancel, giving \(N(G)\le F_m(s)\). The vertical tiling
+attains this.
+
+For equality, both inequalities must be equalities for every such split.
+At positive width and positive budget both \(\EE\NN\) and \(\NN\NN\)
+must be open and both children must attain \eqref{eq:pay}.
+Repeatedly moving right and advancing two rows forces every horizontal
+edge at the bottom of the first \(t\) pairs and all vertical edges
+inside them. At width zero equality forces the whole vertical route.
+Use \(t=s-(2m-1)\) from each end. When \(t>s/2\), this covers all even
+horizontal levels and all vertical edges. Every odd horizontal edge
+would complete a cell. If \(s=4m-2\), only the horizontal row \(y=2t\)
+is undecided among even levels. Every odd level still has an adjacent
+fully open even level, so all odd horizontal edges are forbidden. The
+graph is now a subgraph of the vertical tiling. Losing even one edge
+at the undecided level would lose the path
+\(\NN^{2t}\EE^m\NN^{2(s-t)}\). This proves uniqueness at the boundary
+as well.
+
+\subsection{Odd height and the extremal families}
+Say that \(G\) satisfies \(Q\) when \(\EE\NN\) is open at the start
+and \(\NN\EE\) is open as a final segment. We use the following local
+estimate, proved in Appendix~\ref{app:odd} independently of the desired
+odd-height maximum.
+\begin{lemma}\label{lem:Q}
+If \(m\ge2\), \(s\ge4(m-2)\) and \(Q\) holds at height \(2s+1\),
+then \(N(G)<J_m(s)\).
+\end{lemma}
+Now fix \(4m\le s+2\). For every \(i\le m\) prove \(N(G)\le J_i(s)\)
+at width \(i\) by induction. Widths zero and one follow from
+Lemma~\ref{lem:rough}. Lemma~\ref{lem:Q} deals with \(Q\). Otherwise
+take a half-turn if necessary to close the initial \(\EE\NN\).
+The \(\NN,\EE\EE\) split gives at most \(F_i(s)+J_{i-2}(s)=J_i(s)\)
+by the even-height result and induction.
+
+In the even-area case \(m\) is even. Equality requires that both
+prefixes be available and both bounds attained. After the first north
+step the entire rectangle must be vertically tiled by even-height
+rigidity. In particular level one has all horizontal edges.
+Every remaining subrectangle obtained by deleting two left columns
+inherits that level. In such an equality case of positive even width
+\(i\), an open initial \(\EE\NN\) would forbid \(\NN\EE\), so its
+first north edge would have to be missing. Then the count would be at
+most \(S_{i-1}(s)<F_i(s)\). Indeed \(F_i\ge3F_{i-1}\) and
+\(S_{i-1}=F_{i-1}+C_i\le(1+2/9)F_{i-1}\).
+Thus \(\NN,\EE\EE\) is forced in every remaining pair of columns.
+The north edge at the left of each pair is open, the middle one closed,
+and both bottom east edges are open. The last vertical edge at the
+right boundary is forced by the width-zero case. This is exactly
+the bottom horizontal row with vertical tiling above it. Its half-turn
+differs at the north edge from \((1,0)\).
+Every maximum family contains all paths of its union, and a tiling
+is recovered from its paths as in Theorem~\ref{th:area}. This proves
+Theorem~\ref{th:tall}, since \(4m\le\lfloor n/2\rfloor+2\) is equivalent
+to \(8m\le n+4\).

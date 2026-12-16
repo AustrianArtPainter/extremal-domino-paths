@@ -1,0 +1,36 @@
+import v3_resume.Grid.Widths
+
+#print axioms Grid.mse_width14
+#print axioms Grid.width14
+#print axioms Grid.width14_value
+#print axioms Grid.width14_layout
+#print axioms Grid.mse_proved
+#print axioms Grid.rectangles_proved
+#print axioms Grid.mse_remaining
+#print axioms Grid.square12_exact
+#print axioms Grid.square14_exact
+#print axioms Grid.Narrow.certified
+#print axioms Grid.Narrow.cap04_04
+#print axioms Grid.Narrow.cap04_05
+#print axioms Grid.Narrow.cap05_05
+#print axioms Grid.Narrow.cap05_06
+#print axioms Grid.Narrow.cap06_06
+#print axioms Grid.Narrow.cap06_07
+#print axioms Grid.Narrow.cap07_07
+#print axioms Grid.Narrow.cap07_08
+#print axioms Grid.Narrow.cap08_08
+#print axioms Grid.Narrow.cap08_09
+#print axioms Grid.Narrow.cap09_09
+#print axioms Grid.Narrow.cap09_10
+#print axioms Grid.Narrow.cap10_10
+#print axioms Grid.Narrow.cap10_11
+#print axioms Grid.Narrow.cap11_11
+#print axioms Grid.Narrow.cap11_12
+#print axioms Grid.Narrow.cap12_12
+#print axioms Grid.Narrow.cap12_13
+#print axioms Grid.Narrow.cap12_14
+#print axioms Grid.Narrow.cap13_13
+#print axioms Grid.Narrow.cap13_14
+#print axioms Grid.Narrow.cap14_14
+#print axioms Grid.Narrow.cap14_15
+#print axioms Grid.Narrow.cap14_16

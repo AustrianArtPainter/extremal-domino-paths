@@ -1,0 +1,107 @@
+\section{Introduction}
+Placing all dominoes in one direction creates long unobstructed corridors.
+There is a competing effect. A path may take advantage of one orientation
+near its start and the other near its end. Two rows suffice to distinguish
+the effects, whereas a diagonal arrangement captures the order of growth.
+
+A tiling hides one side of each cell, the seam shared with its partner.
+If each cell is allowed to lose \emph{at least} one side, the partners
+need no longer fit together. Does the extra freedom ever increase the
+maximum number of paths? We give an equivalence, two infinite ranges of
+equality, and a classification of the extremal families in one such range.
+
+\subsection{Historical background and related work}
+In notes written by Walzer for lectures by Ueckerdt at Karlsruhe,
+the optimization question on p.~9 asks whether some uniform orientation
+always maximizes the number of decreasing free paths~\cite{kit}.
+The July 2016 version allows turns at unit grid vertices, including
+the midpoint of a long side. A 2023 presentation by Liu~\cite[slides 3--6]{liu}
+gives an explicit square hypothesis in terms of a binomial coefficient.
+Reflecting the drawing in a horizontal axis gives our convention.
+We do not presume priority or a dependence between these two sources.
+
+Principal Ultrafilter posed the equality question for square-free
+families on 21 August 2026~\cite{mse}. The question gives the width-two
+even-height formula and small values through \(6\times8\).
+Refuting the uniform-orientation prediction leaves this question intact.
+
+Several ingredients have independent histories. Decompositions into
+parts 1 and 2 yield the equal-length composition count studied by
+B\'ona and Knopfmacher~\cite[eq.~(7)]{bk} and Banderier and
+Hitczenko~\cite[Sec.~3.1]{bh}. Our lower bound realizes these pairs
+on one board. The upper bound uses a discrete Nash inequality
+(cf.~\cite[Thm.~2.3]{scz}) with a two-layer comparison specific to
+dominoes. Domino height functions provide classical background for the
+area obstruction~\cite{saldanha}. For even width, the sum \(J\) below
+also counts weakly unimodal words~\cite{oeis}. We prove all the
+inequalities used here. No claim of global priority is made.
+
+\subsection{Definitions and notation}
+The vertices of the \(m\times n\) grid are \((x,y)\) with
+\(0\le x\le m,\ 0\le y\le n\), in integer coordinates. An edge points
+east \(\EE\) or north \(\NN\) and has length one. A path goes from
+\((0,0)\) to \((m,n)\). We distinguish words of steps. A graph \(G\)
+is \emph{square-free} if every unit cell lacks at least one of its four
+edges. Write \(N(G)\) for its path count. A path family is a set, and
+is square-free if the union of its edges is square-free. All paths in
+the union graph can be added without changing this property. Consequently
+\[
+ \Lambda(m,n)=\max_{G\ \text{square-free}} N(G)
+\]
+is also the maximum family size. In a tiling by \(1\times2\) and
+\(2\times1\) dominoes we delete precisely the edge interior to each
+domino. For \(mn\) even let \(D(m,n)\) be the maximum of \(N(G)\) over
+these tiling graphs. The same tiling must serve every path. Thus
+\(D\le\Lambda\). Transposition interchanges the side lengths. Unless
+indicated otherwise dimensions are positive. In recurrences an axis
+has capacity one, and a negative dimension has capacity zero.
+
+Write
+\[
+ F_i(s)=\Ch{i+s}{i},\qquad J_i(s)=\sum_{a=0}^{\lfloor i/2\rfloor}F_{i-2a}(s),
+ \qquad L(m,2s)=F_m(s),\quad L(m,2s+1)=J_m(s).
+\]
+Here \(i,s\ge0\), with \(F_i=J_i=0\) for \(i<0\).
+A vertical tiling at height \(2s\) permits east steps only at even
+heights. Pairing consecutive north steps gives \(F_m(s)\). If \(m\)
+is even and the height is \(2s+1\), tile the bottom row horizontally
+and the rest vertically. The first north step occurs at an even
+abscissa \(2a\), leaving \(F_{m-2a}(s)\) continuations. This gives \(J_m(s)\).
+
+\subsection{Main results}
+\begin{theorem}[Squares]\label{th:sq}
+Let \(k\ge1\), and put \(\ph=(1+\sqrt5)/2\). Then
+\[
+ D(2k,2k)=\Ch{3k}{k}\quad\Longleftrightarrow\quad k\le5,
+ \qquad
+ \frac{\ph^{4k}}{80\sqrt{k}}\le D(2k,2k)
+              \le\frac{128\ph^{4k}}{\sqrt{k}} .
+\]
+Both uniform orientations attain the optimum for \(k\le5\). Neither
+does for \(k\ge6\).
+\end{theorem}
+
+\begin{theorem}[Area criterion]\label{th:area}
+On an even-area board let \(\mathcal P\) be an inclusion-maximal
+square-free family. It is supported by one tiling if and only if every
+member has even area, where area is the sum of the heights of its east
+steps. In this event the tiling is unique and its full path set is
+\(\mathcal P\).
+\end{theorem}
+
+\begin{theorem}[Long rectangles]\label{th:tall}
+Suppose \(1\le m\le n\), \(mn\) is even, and \(8m\le n+4\).
+Then \(\Lambda(m,n)=D(m,n)=L(m,n)\). For even \(n\) the only
+maximizing graph is the vertical tiling. For odd \(n\) the only two are
+the one-horizontal-row construction above and its half-turn. Their
+full path sets give exactly the maximizing families.
+\end{theorem}
+
+\begin{theorem}[Bounded width]\label{th:finite}
+For \(1\le m\le22\) and every \(n\ge m\), \(\Lambda(m,n)=L(m,n)\)
+with the exceptions in Table~\ref{tab:except}. If \(mn\) is even,
+the value in every case equals \(D(m,n)\).
+\end{theorem}
+The finite part of Theorem~\ref{th:finite} supplies the small cases of
+Theorem~\ref{th:sq}. Theorem~\ref{th:tall} does not depend on finite
+search. Theorem~\ref{th:area} has no aspect-ratio restriction.

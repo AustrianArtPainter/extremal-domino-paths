@@ -1,0 +1,114 @@
+\section{When does one tiling support the entire family?}
+For a word \(w\) let \(A(w)\) be the number of pairs of positions
+\(i<j\) carrying \(\NN,\EE\), respectively. This is the sum of the
+heights of the east steps and the number of cells southeast of the path.
+A family is \emph{inclusion-maximal} if no path can be added while
+preserving square-freeness. It is \emph{maximum} if its cardinality
+is \(\Lambda(m,n)\).
+
+\begin{proof}[Proof of Theorem~\ref{th:area}]
+A path on a tiling separates whole dominoes. Its area is even.
+For the converse let \(\mathcal P\) be inclusion-maximal among all
+square-free families. Suppose that every member has even area and
+write \(G\) for the union. Every complete path in any square-free
+supergraph of \(G\) already belongs to \(\mathcal P\). Call a vertex
+live if some path of \(\mathcal P\) visits it. Both ends of every edge
+of \(G\) are live, and prefixes and suffixes through a common vertex can
+be joined freely.
+
+First add the bottom and right boundary paths as one route. If a unit
+square becomes complete with just one newly added edge, the other three
+edges show that both ends of that edge were live. A live bottom vertex
+can only be reached along the bottom, and a live right vertex can only
+continue along the right. Either observation forces the edge to have
+been present. Two newly added edges of one cell are possible only at
+the southeast corner. The other two sides, together with a live prefix
+and suffix, give a path of area one in \(G\), a contradiction. Thus
+the added route is allowed and maximality forces it to be present.
+Transposition replaces area by \(mn-A\), so the other two boundaries
+are present as well.
+
+If a row contains nonlive vertices, take a maximal consecutive run of
+them, flanked by two live vertices. Add the horizontal segment connecting
+these two. Every added edge touches a nonlive vertex, which has no
+vertical edge. No square is completed. A prefix and suffix from the
+flanking vertices now give a new complete path. This contradicts
+maximality, so every vertex is live.
+
+Assign to each vertex the area modulo two of any prefix reaching it.
+A common suffix shows that this is well defined. Call an edge compatible
+if the change of label along it is zero for a north step and \(y\bmod2\)
+for an east step at height \(y\). All edges of \(G\) are compatible.
+Around a cell the required changes sum to one modulo two, so an odd
+number of sides are incompatible. At least one edge leaves the southwest
+corner into the cell boundary, and at least one enters the northeast
+corner along that boundary. These are disjoint pairs of sides. Thus at
+most two sides are missing and exactly one is incompatible.
+
+Keep all compatible edges. The exterior is intact and each cell has
+one missing side. Pairing cells across these missing sides gives a
+tiling. Every open edge of a tiling lies on a complete path. Indeed
+every vertex except the origin has an incoming edge, since two missing
+incoming edges would both border its southwest cell, and the axes are
+open. The analogous statement holds for outgoing edges. By maximality
+all the resulting paths belong to \(\mathcal P\), so this tiling graph
+equals \(G\). Any tiling supporting \(\mathcal P\) must contain \(G\),
+and therefore agree on the unique missing side of each cell.
+\end{proof}
+
+\begin{corollary}\label{cor:best}
+For each fixed even-area board, \(\Lambda=D\) holds if and only if
+there exists a maximum square-free family all of whose members have
+even area.
+\end{corollary}
+\begin{proof}
+If equality holds, take all paths of a maximizing tiling. Conversely a
+maximum family is inclusion-maximal, so Theorem~\ref{th:area} gives
+\(D\ge\Lambda\).
+\end{proof}
+
+\begin{example}[Separate realizability is insufficient]\label{ex:separate}
+On a \(3\times6\) board take the two extreme boundary paths and the two
+words
+\[
+ \mathsf{ENENNENNN},\qquad \mathsf{NNNENNENE}.
+\]
+The inner paths have east-step heights \((0,1,3)\) and \((3,5,6)\).
+Their union with the extreme paths is square-free, with precisely
+these four complete routes (Fig.~\ref{fig:four}). The areas are
+\(0,4,14,18\).
+Number rows and columns from zero. Tile column zero vertically, put
+horizontal dominoes across columns one and two in rows \(0,3,4,5\),
+and fill the remaining two columns in rows one and two vertically.
+This supports the first inner path. The half-turn supports the second.
+\end{example}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.49cm,y=.49cm,draw=ink]
+\foreach \i in {0,1,2}{\foreach \j in {0,...,5}{
+ \pgfmathtruncatemacro{\inside}{((\i==0)&&(\j<=2))||((\i==1)&&(\j>=1)&&(\j<=4))||((\i==2)&&(\j>=3))}
+ \ifnum\inside=1 \fill[sky] (\i,\j) rectangle ++(1,1);\fi
+}}
+\draw[draw=ink!30,step=.49cm] (0,0) grid (3,6);
+\draw[ink,line width=1pt] (0,0) rectangle (3,6);
+\draw[sea,line width=1.5pt] (0,0)--(1,0)--(1,1)--(2,1)--(2,3)--(3,3)--(3,6);
+\draw[rust,line width=1.5pt] (0,0)--(0,3)--(1,3)--(1,5)--(2,5)--(2,6)--(3,6);
+\foreach \i/\j in {0/0,0/2,1/1}{\fill[ink] (\i+.5,\j+.5) circle (2.4pt);}
+\foreach \i/\j in {0/1,1/2}{\draw[ink,line width=.85pt] (\i+.5,\j+.5) circle (3.1pt);}
+\node[right,text=ink,text width=8.4cm,align=left] at (4.5,3)
+{The shaded region must tile internally if both colored paths are
+open. Each of the three filled cells can only pair with a cell marked
+by a ring. There are just two such cells.};
+\end{tikzpicture}
+\caption{The four paths of Example~\ref{ex:separate}. Thin grid lines
+serve as guides. The union graph consists of the heavy lines.}
+\label{fig:four}
+\end{figure}
+
+In a common tiling no domino could cross either inner path. Between
+them the row ranges in the three columns would be \([0,2],[1,4],[3,5]\).
+The cells \((0,0),(0,2),(1,1)\) have only \((0,1),(1,2)\) available
+as neighbors in this region. There is no common tiling.
+Adding \(\mathsf{ENEENNNNN}\) preserves square-freeness, so this
+family fails the inclusion-maximality hypothesis.

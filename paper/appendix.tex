@@ -1,0 +1,47 @@
+\section{Certificate format and independent replay}\label{app:format}
+For a target \(m\times n\) the file name gives its two side lengths.
+Its first line gives \(m,n,z,t\), where \(z\) is the proposed upper
+bound and \(t\) is the number of explicit splits. Read the remaining
+\(4t+1\) integers in preorder. A positive token \(1+i+mj\) chooses
+the cell with southwest corner \((i,j)\). Visit its top, right,
+bottom and left sides in that order. Add the chosen absence before
+entering a child and undo it on return. A zero invokes
+\eqref{eq:rule}. The sole special token \(-1\) is allowed only for
+the right and left children of a southwest-cell split at the root
+of a square. Transposing the preceding child then gives the missing
+branch. The supplied checker executes this reflected branch too.
+
+A verifier can reconstruct every cap without any search output.
+Process pairs \(0\le m\le n\le32,\ m\le22\) by increasing \(m+n\).
+Use an axis price of one. For an internal price table list the cells
+of the dimension table in lexicographic order
+\(0\le i\le m,\ i\le j\le n\), omitting \((m,n)\). Only these
+previously proved values are supplied to the C++ checker, between
+the header and the preorder tokens. An archived input file for a
+wider tree includes a final incumbent line. Discard that line. In
+particular the search for \(16\times16\) began with a lower incumbent.
+Using the incumbent as a cap on the full rectangle would be circular.
+
+The checker represents a physical subrectangle by its four endpoint
+coordinates. It keeps an ordered list of subrectangles containing each
+edge. After declaring the edge absent, only these prices can change,
+and all lower prices are available in side-sum order. This is equivalent
+to a full local recomputation. All tree dimensions here are at most
+26 on either axis and the sum is at most 48. Even the number of
+unrestricted words is bounded by \(2^{48}\). The one-step sum bounds
+the stored finite prices by the corresponding unrestricted counts,
+and a two-term sum fits in signed 64-bit arithmetic. The sentinel
+\(2^{52}\) is used only as an initial cap. The Python assembler uses
+arbitrary-precision integers.
+
+The width-14 Lean route has a different representation. A certificate
+instruction yields an upper bound conditional on a partial set of
+missing edges and the proper-rectangle hypotheses. A branch discharges
+its newly assumed side before combining the four implications. The root
+has no outstanding missing-edge assumption. Only proper dimensions can
+use table entries. A reader constructs proof terms for these rules,
+which are checked by the kernel. The assembled theorem discharges the
+proper-dimension hypotheses by strong induction. The text certificates
+are embedded in the five modules \code{Caps10} through \code{Caps14}.
+Neither the search heuristic nor a call to the C++ executable is needed
+to check these terms in Lean.

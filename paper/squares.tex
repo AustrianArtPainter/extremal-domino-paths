@@ -1,0 +1,170 @@
+\section{The square threshold and the growth rate}
+\subsection{A two-row counterexample and its infinite extension}
+For a square of side \(2k\) either uniform orientation gives
+\(A_k=\Ch{3k}{k}\). Lay horizontal dominoes in the bottom two rows
+and vertical dominoes everywhere else. The first two north steps occur
+at coordinates \(2i,2j\) with \(0\le i\le j\le k\). These coordinates
+determine the prefix up to and including the second north step. Hence
+the number of paths is
+\begin{equation}\label{eq:two}
+ T_k=\sum_{j=0}^k(j+1)F_{2k-2j}(k-1).
+\end{equation}
+For \(k=6\) this is \(18\,666>18\,564\). Figure~\ref{fig:boards}
+specifies the tiling completely.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.34cm,y=.34cm,draw=ink,line width=.36pt]
+\foreach \panel in {0,1,2} {
+ \begin{scope}[xshift=\panel*5.02cm]
+ \foreach \i in {0,...,5} {
+  \foreach \j in {0,...,5} {
+   \pgfmathtruncatemacro{\vertflag}{(\panel==0)||((\panel==1)&&(\j>0))||((\panel==2)&&(\i+\j<6))}
+   \ifnum\vertflag=1
+    \foreach \d in {0,1}{\draw[fill=aqua] (2*\i+\d,2*\j) rectangle ++(1,2);}
+   \else
+    \foreach \d in {0,1}{\draw[fill=sand] (2*\i,2*\j+\d) rectangle ++(2,1);}
+   \fi
+  }
+ }
+ \draw[line width=.72pt] (0,0) rectangle (12,12);
+ \ifnum\panel=2
+  \draw[rust,densely dashed,line width=.7pt] (0,12)--(12,0);
+  \foreach \h in {0,...,6}{\fill[rust] (2*\h,12-2*\h) circle (2pt);}
+ \fi
+ \end{scope}
+}
+\node[font=\small,text=ink] at (6,-1.15) {Uniform \(\cdot\) \(18\,564\)};
+\node[font=\small,text=ink] at (20.76,-1.15) {Two rows \(\cdot\) \(18\,666\)};
+\node[font=\small,text=ink] at (35.53,-1.15) {Diagonal construction};
+\end{tikzpicture}
+\caption{Three tilings of the same \(12\times12\) square. Paths travel
+from lower left to upper right. The marked vertices in the third
+tiling support disjoint classes of paths. The dashed line is a cut.}
+\label{fig:boards}
+\end{figure}
+
+For a uniform proof of strict improvement put \(u=k-6\ge0\),
+\(a=2u+2\), \(s=u+5\), and \(P(a,t)=\prod_{i=1}^t(a+i)\). Then
+\(A_k=3F_{a+10}(s)\). Multiplication by \(P(a,10)/F_a(s)>0\) changes
+\(F_{a+t}(s)\) into \(B(t)=P(a+s,t)P(a+t,10-t)\).
+The first six summands of \eqref{eq:two}, less \(A_k\), give after
+this scaling
+\[
+ \sum_{j=0}^{5}(j+1)B(10-2j)-3B(10)
+     =6(u+3)(u+4)(u+5)Q(u),
+\]
+where expansion yields
+\[
+\begin{split}
+ Q(u)={}&3009600+11003208u+12779908u^2+7182242u^3\\
+        &+2217219u^4+384141u^5+34961u^6+1297u^7.
+\end{split}
+\]
+All coefficients are positive and the omitted terms are nonnegative.
+For \(k=1,\ldots,5\), Theorem~\ref{th:finite} gives
+\(3,15,84,495,3003\), respectively. This proves the threshold.
+
+\subsection{A lower bound on one board}\label{sec:lower}
+Index the \(2\times2\) blocks by \((a,b)\) starting at zero. Use two
+vertical dominoes if \(a+b<k\) and two horizontal ones otherwise.
+For each \(j=0,\ldots,k\) consider \(v_j=(2k-2j,2j)\). The rectangle
+from the origin to \(v_j\) is vertical throughout, and the rectangle
+from \(v_j\) to the opposite corner is horizontal throughout.
+Both segments have \(\Ch{2k-j}{j}\) choices. Each path visits exactly
+one vertex of the line \(x+y=2k\), so the contributions are disjoint.
+This realizes a lower bound
+\[
+ D(2k,2k)\ge S_{2k},\qquad
+ S_n=\sum_{j=0}^{\lfloor n/2\rfloor}c_{n,j}^2,\quad c_{n,j}=\Ch{n-j}{j}.
+\]
+Indeed \(c_{n,j}\) counts ordered compositions of \(n\) into ones
+and \(j\) twos. Equal lengths of two such compositions force the
+same \(j\). For explicit finite constants we include an elementary
+estimate.
+
+Extend \(c_{n,j}\) by zero. Write \(d_{n,j}=(\ph+2)j-n\), and let
+\(M_n,B_n,C_n\) be the sums of \(c_{n,j}\) times \(1,d_{n,j},d_{n,j}^2\),
+respectively. From \(c_{n+2,j}=c_{n,j-1}+c_{n+1,j}\) we get the
+Fibonacci recurrence for \(M\), with \(M_0=M_1=1\). Hence
+\(M_n\ge\ph^n/2\), and \(M_{n+1}-\ph M_n=(1-\ph)^{n+1}\).
+The two increments of \(d\) are \(\ph,-1\), giving
+\begin{align*}
+ B_{n+2}&=B_n+B_{n+1}-(1-\ph)^{n+1},\\
+ C_{n+2}&=C_n+C_{n+1}+2\ph B_n-2B_{n+1}+\ph^2M_n+M_{n+1}.
+\end{align*}
+Induction from \(B_0=0,B_1=-1\) gives \(|B_n|\le2M_n-1\).
+The last four terms in the second equation sum to at most
+\(12M_n+6M_{n+1}\), so induction from \(C_0=0,C_1=1\) yields
+\(C_n\le6nM_n\). At \(n=2k\), indices with
+\(|d_{2k,j}|>5\sqrt{k}\) carry at most \(12M_{2k}/25\).
+There are at most \(1+10\sqrt{k}/(\ph+2)\le5\sqrt{k}\) remaining
+indices. By Cauchy--Schwarz,
+\[
+ S_{2k}\ge\frac{(M_{2k}/2)^2}{5\sqrt{k}}\ge\frac{\ph^{4k}}{80\sqrt{k}}.
+\]
+
+\subsection{Upper bound by dissipation over two layers}\label{sec:energy}
+Fix a tiling of side \(n=2k\) and let \(r=1/\ph\). Then \(r+r^2=1\)
+and \(1/2\le r\le3/4\). At a vertex \(v\) set \(g(v)=1\) for two
+incoming edges and \(g(v)=r\) otherwise. Define \(h\) in the same way
+for outgoing edges. Write
+\[
+ \mu(v)=g(v)h(v),\qquad w(v,u)=r g(v)h(u)
+ \quad\text{on an open edge }v\to u.
+\]
+At each vertex each of the incoming and outgoing sums of \(w\) is
+at most \(\mu\). For two children, one child lacks an outgoing edge
+by the condition on the intervening cell. Thus the outgoing sum
+divided by \(g(v)\) is at most \(r(1+r)=1\). With one child it is
+at most \(r\). Reverse the argument for the incoming sum. At a left-axis
+vertex above the origin the incoming deficit is at least
+\(r(1-r)h\ge1/16\), since its only possible parent also lies on the axis.
+
+On \(D_t=\{(i,t-i):0\le i\le t\}\), \(0\le t\le n\), let \(p(v)\) count
+paths to \(v\), multiplied by \(r^t\), and set \(f=p/g\). We have
+\[
+ \mu(u) f(u)=\sum_{v\to u} w(v,u) f(v)\quad(u\in D_t,\ 1\le t\le n),\qquad
+ \sum_{D_t}\mu f\le1,\qquad E_t=\sum_{D_t}\mu f^2 .
+\]
+The mass starts at \(h(0,0)\) and cannot increase. Also \(E_0\le2\).
+Let \(Q_t\) be the sum of \(w(v,u)(f(u)-f(v))^2\) across layers \(t,t+1\).
+Expanding the square shows that \(E_t-E_{t+1}-Q_t\) is the sum
+of the outgoing deficits on \(D_t\) and the incoming deficits on
+\(D_{t+1}\), each multiplied by the corresponding \(f^2\). In particular
+\[
+ E_t-E_{t+1}\ge Q_t+f(0,t+1)^2/16.
+\]
+
+Put \(v_i=f(i,t+1-i)\) and \(G=v_0^2+\sum_{i=0}^t(v_{i+1}-v_i)^2\).
+For \(t+2\le n\), two neighbors on \(D_{t+1}\) are opposite corners
+of a cell. Exactly one side is missing. Thus they have either a common
+parent or a common child connected to both. Comparing via this vertex
+costs at most \(16\) times the sum of the two weighted squared
+differences, since \(w\ge1/8\). Each edge borders at most two cells.
+Using also the left-axis deficit gives
+\[
+ G\le64(E_t-E_{t+2}).
+\]
+This argument uses the exact one-side loss of a tiling.
+For a general square-free graph both connections can fail.
+
+Telescope \(v_i^2-v_{i-1}^2\) from the virtual value \(v_{-1}=0\).
+By Cauchy--Schwarz and \(\mu\ge1/4\),
+\[
+ \max v_i^2\le2\sqrt{G\sum v_i^2}\le4\sqrt{GE_{t+1}}.
+\]
+The mass bound implies \(E_{t+1}\le\max v_i\). Hence
+\(E_{t+1}^3\le16G\), including the zero case, and
+\(E_{t+2}^3\le1024(E_t-E_{t+2})\).
+Inductively \((j+1)E_{2j}^2\le1024\) for \(0\le j\le k\).
+Indeed put \(A=E_{2j}, B=E_{2j+2}\). If \((j+1)B^2<512\) the next
+bound follows at once. Otherwise \(1024(A^2-B^2)\ge2B^4\), so
+\((j+1)(A^2-B^2)\ge B^2\), as required.
+
+Since \(\sum_{D_n}p^2\le4E_n\), applying the same estimate in reverse
+from the far corner, with bars denoting reversed quantities, gives
+\[
+ N(G)r^{2n}=\sum_{D_n}p\bar p\le2(E_n+\bar E_n)\le128/\sqrt{k}.
+\]
+This completes the growth estimate of Theorem~\ref{th:sq}.

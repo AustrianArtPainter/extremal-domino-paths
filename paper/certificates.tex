@@ -1,0 +1,132 @@
+\section{Computer-assisted exact bounds}\label{sec:finite}
+Table~\ref{tab:except} lists every departure from \(L\) for short side
+at most 22. Odd areas occur as intermediate problems in the induction.
+The proof has three parts. We check constructive lower bounds, certify
+a finite upper table, and prove that no further exception can occur.
+
+\begin{table}[htbp]
+\centering\small
+\caption{All exceptions in Theorem~\ref{th:finite}. A star marks odd
+area, where only \(\Lambda\) is asserted. In a row profile \(v^{[h]}\)
+means \(h\) consecutive entries \(v\). The lowest row pair comes first.}
+\label{tab:except}
+\begin{tabular}{@{}crrl@{}}
+\toprule
+\(m\times n\) & \(L(m,n)\)& \(\Lambda(m,n)\) & One row profile\\
+\midrule
+\(12\times12\)&18564&18666&\(6^{[5]},0\)\\
+\(14\times14\)&116280&118008&\(7^{[6]},0\)\\
+\midrule
+\(15\times15^*\)&295680&298020&\(7^{[6]},1\)\\
+\(16\times16\)&735471&753599&\(8^{[6]},2,1\)\\
+\(17\times17^*\)&1883167&1911633&\(8^{[7]},1\)\\
+\(17\times18\)&3124550&3145572&\(8^{[8]},0\)\\
+\(18\times18\)&4686825&4863027&\(9^{[7]},2,1\)\\
+\(18\times19\)&7963384&7977668&\(9^{[8]},1\)\\
+\(19\times19^*\)&12066626&12378210&\(9^{[7]},2,1\)\\
+\(19\times20\)&20030010&20297889&\(9^{[9]},0\)\\
+\(20\times20\)&30045015&31530879&\(10^{[7]},3,2,1\)\\
+\(20\times21\)&51325352&51750289&\(10^{[9]},1\)\\
+\(20\times22\)&84672315&84793281&\(10^{[10]},1\)\\
+\(21\times21^*\)&77699128&80541228&\(10^{[8]},2,1\)\\
+\(21\times22\)&129024480&131985152&\(10^{[9]},1,0\)\\
+\(22\times22\)&193536720&205970021&\(11^{[8]},3,2,1\)\\
+\(22\times23\)&332095816&336757869&\(11^{[9]},2,1\)\\
+\(22\times24\)&548354040&552423841&\(11^{[11]},1\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Physical witnesses}
+Set \(a=\lfloor m/2\rfloor,\ b=\lfloor n/2\rfloor\).
+Place a \(2a\times2b\) subrectangle at the southeast corner and
+divide it into blocks of side two. In row pair \(j\), use the first
+\(r_j\) blocks for vertical dominoes and the rest for horizontal ones.
+An extra left column receives vertical dominoes in its lower \(2b\)
+cells. An extra top row receives horizontal dominoes in its rightmost
+\(2a\) cells. If both occur, delete the top edge of the remaining
+northwest cell. Only in this odd-area case is there a singleton.
+Every cell now has a missing side, and at even area this gives a tiling.
+
+For the regular value set \(r_j=a\) throughout. Even height gives the
+vertical count. At odd height the last north step occurs at \(x=m-2i\)
+for \(0\le i\le a\), and the initial segment contributes \(F_{m-2i}(b)\).
+For odd width the deleted top edge excludes \(x=0\), just as required.
+For the listed exceptions evaluate the physical graph by
+\[
+ p(0,0)=1,\qquad p(x,y)=
+ {\bf1}_{(x-1,y)\to(x,y)}p(x-1,y)+
+ {\bf1}_{(x,y-1)\to(x,y)}p(x,y-1)
+\]
+away from the origin, omitting outside terms. This verifies the lower
+bounds in the table. The two square profiles beginning with \(6\)
+and \(7\) are half-turns of the construction in \eqref{eq:two}.
+
+\subsection{What a proof tree certifies}
+Let \(T(i,j)\) be the stated target, sorted by shorter side, with
+the axis and negative-index conventions of the introduction.
+Induct on the side sum. At a target \(m\times n\), only proper
+subrectangles can use previously established bounds. If
+\eqref{eq:two-step} gives the target, no tree is needed. Otherwise
+an internal node chooses a cell and has four children, each declaring
+one side of that cell absent. Their union covers all square-free
+possibilities. No independence or disjointness of the branches is
+required.
+
+At a leaf fix just the declared absences. Price each physical
+subrectangle in order of increasing side sum. A point costs one.
+Use the earlier target for the dimensions as a cap on a proper
+subrectangle. At either corner let \(e,n',ee,nn\) be the prices of
+the residual rectangles after one east, one north, two east and two
+north steps, respectively, reading backwards after a half-turn at the
+far corner. A term is zero if its prefix cannot fit or a required edge
+is declared absent. At that corner a valid upper bound is
+\begin{equation}\label{eq:rule}
+                \min\{e+n',\ \max(e+nn,n'+ee)\}.
+\end{equation}
+The first sum partitions by the first edge. The other bound uses the
+two possible splits at a cell. On a nontrivial axis take the
+single available direction, which also satisfies \eqref{eq:rule}.
+Take the minimum of the cap, when present, and both corner bounds.
+The entire board has no cap. Induction on the subrectangle dimensions
+proves validity of every price, then induction up the tree proves
+the root bound. The implementation may reuse prices of rectangles
+unaffected by the newly declared edge.
+
+The upper table for \(m\le14,\ m\le n\le16\) has 133 positive entries.
+Of these 109 use \eqref{eq:two-step}, and 24 have trees. The corresponding
+Lean proof terms use 2,258,129 certificate instructions. The 24 raw
+trees together have 18,984 leaves. The extension
+\(15\le m\le22,\ m\le n\le32\) has 116 entries. Of these 84 use the
+two-step bound directly. For the other 32 the archived checker visited
+4,003,282 explicit leaves and 3,599,746 additional leaves replayed by
+transposition. The inputs include 7,679 proper-rectangle prices,
+counted with repetition. They are compared to the previously proved
+table independently of the search. Appendix~\ref{app:format} specifies
+the data and exact order of operations.
+
+\subsection{Why the finite computation covers every longer board}
+For the first table use \(s_0=8\) and maximum width 14, and for the
+extension use \(s_0=16\) and maximum width 22. The last two heights
+\(2s_0-1,2s_0\) have regular values throughout. All predecessors used
+at new heights still have the same shorter-side orientation. For
+\(s\ge s_0\) consider heights \(2s+1\) and \(2s+2\). The differences
+between the target and the two branch prices at each height are
+\begin{align*}
+ J_m(s)-J_{m-1}(s)-J_m(s-1)&=0,\\
+ J_m(s)-F_m(s)-J_{m-2}(s)&=0,\\
+ F_m(s+1)-F_{m-1}(s+1)-F_m(s)&=0,\\
+ F_m(s+1)-J_m(s)-F_{m-2}(s+1)&=F_{m-1}(s)-J_{m-2}(s).
+\end{align*}
+These follow from Pascal's rule and \eqref{eq:RS}.
+For \(m=1\) the last difference is one. For \(m\ge2\) write
+\(H_i(s)=F_{i+1}(s)-J_i(s)\), with \(i=m-2\).
+Then \(H_0(s)=s\) and \(H_i(s)=H_{i-1}(s)+H_i(s-1)\) for \(i\ge1\).
+Direct substitution at \(s_0\) gives positive values for
+\(0\le i\le12\) at 8 and \(0\le i\le20\) at 16. Thus the last
+difference stays positive. Equivalently the supplied checker
+evaluates these polynomials of degree at most \(m\) at \(m+1\)
+successive integers and verifies the nonnegative Newton coefficients
+at 16. Since \(\Ch{t}{j}\ge0\) for integers \(t\ge0\), that test
+covers the infinite tail. The two-step recurrence now gives every
+remaining upper bound by induction. This finishes Theorem~\ref{th:finite}.

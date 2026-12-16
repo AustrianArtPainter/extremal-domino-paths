@@ -1,0 +1,160 @@
+\section{The odd-height corner estimate}\label{app:odd}
+This appendix proves Lemma~\ref{lem:Q}. For a graph of width \(m\)
+and height \(2r+1\) put
+\[
+ Z(G)=12\big(S_m(r)-N(G)\big)+9U_m(r).
+\]
+It is nonnegative by Lemma~\ref{lem:rough}. We prove the stronger
+intermediate estimate
+\begin{equation}\label{eq:score}
+           Q,\quad m\ge2 \quad\Longrightarrow\quad Z(G)\ge6F_{m-2}(r).
+\end{equation}
+An open \(\EE\NN\) at positive half-height gives
+\(Z(G)\ge Z(G_E)+Z(G_V)\) by Pascal's rule. A missing first east edge
+gives \(N(G)\le R_m(r)\), hence \(Z(G)\ge12S_{m-2}(r)\).
+
+\subsection{Four auxiliary comparisons}
+First, at width \(i\) and heights \(2r,2r+1\), respectively, we can
+sharpen Lemma~\ref{lem:rough} to
+\begin{equation}\label{eq:three}
+          R_i(r)-R_{i-3}(r),\qquad S_i(r)-S_{i-3}(r).
+\end{equation}
+For \(i<3\) this is the lemma itself. At \(i\ge3\) the differences at
+half-height zero are at least one for height zero and
+\(2f_{i-1}\ge1+\lfloor i/2\rfloor\) for height one.
+Induct on the sum of dimensions. The first split uses Pascal's rule.
+The second at odd height uses \(S_i=R_i+S_{i-2}\).
+At even height the remaining slack is \(P_i(r)-P_{i-3}(r)\).
+It is nonnegative except at \(i=4,r=1\), where it is \(-1\).
+There the first north step leaves height one and width four, with
+at most three paths against the bound \(S_4(0)-S_1(0)=4\). This
+saves the missing unit.
+
+Second, \(P_n(r)\ge F_{n-2}(r)\) if \(n\ge2,\ r\ge2n\). The ratio is
+\(r(r-1)/((n-1)(n+r-2))\), at least one. Also \(2S_i(v)\le S_{i+1}(v)\)
+when \(v\ge i+1\), by comparing corresponding terms in the nonnegative
+expansion of \(S_i=F_i+C_{i+1}\) from \eqref{eq:RS}.
+
+Third, for \(n\ge2,\ r\ge2n,\ v\ge r-1\),
+\begin{equation}\label{eq:four}
+                  4S_{n-1}(v)+F_{n-1}(r)\le 2S_n(v).
+\end{equation}
+For \(n=2\) we have \(2S_2(v)-4S_1(v)=v(v-1)\ge r+1\).
+For \(n\ge3\), \(C_{n+1}(v)\ge2C_n(v)\) by the same termwise
+comparison. Thus \(S_n(v)-2S_{n-1}(v)\ge(1-1/n)F_{n-1}(v)\).
+Now \(F_{n-1}(r)\le(1+(n-1)/(2n))F_{n-1}(v)\) and
+\(2(1-1/n)\ge1+(n-1)/(2n)\).
+
+Fourth, for \(m\ge2,\ r\ge4(m-2)\),
+\begin{equation}\label{eq:U}
+                      7U_m(r)<2F_{m-2}(r).
+\end{equation}
+Width two is immediate. Otherwise \(5F_{i-1}(r)\le F_i(r)\)
+for \(1\le i\le m-2\). Applying \eqref{eq:RS} successively for \(i\le m\)
+gives \(C_i\le(25/19)F_{i-3}\) and \(U_i\le(625/456)F_{i-3}\), since
+\[
+ 1+\tfrac{25}{19}(\tfrac15+\tfrac1{25})=\tfrac{25}{19},
+ \qquad \tfrac{25}{19}+\tfrac{625}{456}\tfrac1{25}=\tfrac{625}{456}.
+\]
+Use \(7\cdot625/456<10\).
+
+\subsection{Local forcing}
+Consider width \(n\ge2\), height \(2v+1\) and \(v\ge n\).
+If the north edge from \((0,2)\) is missing then
+\begin{equation}\label{eq:local}
+                         N(G)\le2S_{n-1}(v).
+\end{equation}
+If \(\EE\NN\) is open, the prefix \(\NN\NN\) must continue east.
+This gives at most \(S_{n-1}(v)+S_{n-1}(v-1)\).
+Otherwise the \(\EE\EE\) group has at most \(S_{n-2}(v)\).
+After the first \(\NN\), if the new turn \(\EE\NN\) is open, both
+\(\NN\EE\) and \(\NN\NN\) there are impossible, so this group has at
+most \(R_{n-1}(v)\). If the new turn is closed, split again by
+\(\EE\EE,\NN\), the latter forcing an east step. This gives at most
+\(R_{n-2}(v)+S_{n-1}(v-1)\) for the original north group.
+Use \(R\le S\), monotonicity in \(v\) and \(2S_{n-2}(v)\le S_{n-1}(v)\).
+
+A complementary fact holds at width \(n\ge2\), height \(2r+1\)
+with \(r\ge2n\). If the initial \(\EE\NN\) is closed and
+\[
+                   2N(G)>2S_n(r)-F_{n-2}(r),
+\]
+then the east edge from \((0,2)\) is missing. Indeed the rectangle
+\(W\) above the first row satisfies
+\(2N(W)>2R_n(r)-F_{n-2}(r)\) by the second split. A closed initial
+\(\EE\NN\) in \(W\) costs \(P_n(r)\) by \eqref{eq:slack}, and a missing
+first north edge costs at least \(R_n(r-1)\ge P_n(r)\).
+Both contradict the second comparison. The two edges of \(\EE\NN\)
+and the first north edge of \(W\) therefore force the remaining side
+of that cell to be absent.
+
+\subsection{Base cases for the score}
+At width two, \(Q\) implies \(N(G)\le F_2(r)\). If the entire middle
+vertical line is open, we can dispense with \(Q\) for this bound.
+When the initial east edge is absent use \(R_2(r)=F_2(r)\) above
+the first row. Otherwise the first split gives at most \(r+1\) paths
+starting east, plus at most \(F_2(r-1)\) by induction when \(r>0\).
+At \(r=0\) the second group is empty. If a middle vertical edge is
+absent, the final \(\NN\EE\) ensures that some missing edge starts
+at \(y<2r\), so \(r\ge1\). After an initial east step, the second
+east step can occur only at nonconsecutive heights in \([0,y]\).
+There are at most \(r\) choices. Add \(S_2(r-1)=F_2(r-1)+1\) for the
+other group. This proves the bound and gives \(Z\ge12\).
+
+For \(m\ge4,\ r<2(m-1)\) we have \(F_{m-2}\le(7/2)F_{m-3}\).
+Equations \eqref{eq:three} and \eqref{eq:RS} give
+\(Z\ge12S_{m-3}+9U_m\ge21F_{m-3}\), which suffices.
+For \(m=3,\ r\le2\), use \(Z\ge12+9=21\).
+
+The remaining small case is \(3\times7\). We show \(N(G)\le23\)
+under \(Q\). Put \(A=G_E,B=G_V\). Then \(N(A)\le11,\ N(B)\le13\)
+by Lemma~\ref{lem:rough} and \eqref{eq:three}. Suppose \(N(A)=11\).
+The width-two bound rules out \(Q\) for \(A\), so its initial
+\(\EE\NN\) is closed as the final turn survives. After a north step
+at least ten paths remain on a \(2\times6\) rectangle. A closed
+\(\EE\NN\) would give at most \(S_2(2)+R_0(3)=8\), and a missing
+north edge at most \(R_1(3)=4\). Consequently the east edge of \(A\)
+from \((0,2)\) is missing. The north edge there is open by \eqref{eq:local},
+since \(2S_1(3)=8\). If \(B\) lacks its first east edge, then
+\(N(B)\le R_3(2)=11\). Otherwise \(\EE\NN\) in \(B\) is open.
+The initial east step has to continue north, leaving at most
+\(R_2(2)=6\) paths, and the double north group contributes at most
+\(S_3(1)-1=6\). In all cases \(N(A)+N(B)\le23\), giving \(Z\ge33\).
+
+\subsection{One or two layers at a time}
+Induct on \(m+r\) in \eqref{eq:score}, taking \(m=n+1\), \(n\ge2\)
+and \(r\ge2n\) after the base cases. Suppose \(Q\) and
+\(Z(G)<T=6F_{n-1}(r)\). Delete the bottom \(2i\) rows to obtain \(G_i\),
+and let \(A_i=(G_i)_E\).
+
+For \(i=0,1\), whenever \(G_i\) has an open \(\EE\NN\) and
+\(Z(G_i)<T\), both \(Z(A_i)\) and \(Z(G_{i+1})\) are below \(T\).
+Putting \(v=r-i\), we get from \eqref{eq:four}
+\[
+            2N(A_i)>2S_n(v)-F_{n-1}(r)\ge4S_{n-1}(v).
+\]
+Thus \eqref{eq:local} forces the north edge of \(A_i\) from \((0,2)\).
+Consequently \(G_{i+1}\) either satisfies \(Q\) or lacks its first
+east edge, in which case \(Z(G_{i+1})\ge12F_{n-1}(v-1)\).
+At \(i=0\) the latter contradicts \(Z(G_1)<T\), since
+\(F_{n-1}(r)\le2F_{n-1}(r-1)\). In particular \(G_1\) satisfies \(Q\).
+
+If \(Z(A_0)\ge6F_{n-2}(r)\), induction for \(G_1\) and Pascal's rule
+give \(Z(G)\ge T\). Otherwise induction excludes \(Q\) for \(A_0\).
+The final turn survives, so the initial turn is closed. Moreover
+\(2N(A_0)>2S_n(r)-F_{n-2}(r)\). Local forcing now removes the first
+east edge of \(A_1\). Thus \(Z(A_1)\ge12F_{n-2}(r-1)\).
+For \(n=2\) we have \(F_{n-2}=1\). For \(n\ge3\),
+\(Z(A_0)\ge9U_n(r)\ge6F_{n-3}(r)=6(F_{n-2}(r)-F_{n-2}(r-1))\).
+In both cases
+\[
+ Z(A_0)+Z(A_1)\ge6F_{n-2}(r)+6F_{n-2}(r-1).
+\]
+Apply the preceding propagation at \(i=1\). By induction if \(G_2\)
+satisfies \(Q\), or the missing-edge bound otherwise,
+\(Z(G_2)\ge6F_{n-1}(r-2)\). Adding the last three scores and applying
+Pascal twice gives \(Z(G)\ge T\), the final contradiction.
+
+This proves \eqref{eq:score}. If \(r\ge4(m-2)\) and \(N(G)\ge J_m(r)\)
+then \(Z(G)\le21U_m(r)<6F_{m-2}(r)\) by \eqref{eq:U}.
+This proves Lemma~\ref{lem:Q}.

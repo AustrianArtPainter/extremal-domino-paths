@@ -1,0 +1,233 @@
+{
+  "group": "Bits",
+  "verified_utc": "2026-12-15T11:10:59.048+00:00",
+  "order": [
+    "v3_resume.audits.Bits"
+  ],
+  "axioms_by_target": {
+    "Grid.wideProbe_ok": [
+      "propext"
+    ]
+  },
+  "exporter": {
+    "sha256": "7f8824a0717db2fbd7f34e6749244d73931bc2df8617fad16a0129ab3adbbc9b",
+    "bytes": 784643,
+    "targets": [
+      "Grid.wideProbe_ok"
+    ],
+    "axioms": [
+      "propext"
+    ],
+    "negative_sha256": "04ef0a4bb89a90160e83b443dca911ae10979ad3b7a736c7673ce7a71b719752",
+    "mutation": {
+      "line": 14568,
+      "target": "Grid.wideProbe_ok",
+      "original": 11912,
+      "invalid": 11911
+    },
+    "rows": {
+      "meta": 1,
+      "in": 2277,
+      "il": 18,
+      "ie": 2269,
+      "bvar": 22,
+      "forallE": 1838,
+      "const": 549,
+      "app": 7235,
+      "inductive": 41,
+      "def": 202,
+      "thm": 115,
+      "axiom": 1
+    }
+  },
+  "commands": [
+    {
+      "id": "host",
+      "utc": "2026-12-15T11:10:08.836+00:00",
+      "ended": "2026-12-15T11:10:08.839+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ca2316c5cc0223769928e339efe84f91c86033da50faee01b8246616230d95da"
+    },
+    {
+      "id": "lean",
+      "utc": "2026-12-15T11:10:08.840+00:00",
+      "ended": "2026-12-15T11:10:08.877+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ec3c7d48b6d993aa1b65e568d2f92a8c3a7309831f7cc90ae93938afb45cfb75"
+    },
+    {
+      "id": "lake",
+      "utc": "2026-12-15T11:10:08.878+00:00",
+      "ended": "2026-12-15T11:10:08.914+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "8c62ce15e83418b092c8f6a95b63dda816652ca483a9052d458cf85fbd21023d"
+    },
+    {
+      "id": "mathlib",
+      "utc": "2026-12-15T11:10:08.915+00:00",
+      "ended": "2026-12-15T11:10:08.936+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "3d006877f3a4ba74e3d140cf9b43f17d3f50f957bdcb7c349d93d374cd25adc9"
+    },
+    {
+      "id": "prefix",
+      "utc": "2026-12-15T11:10:08.936+00:00",
+      "ended": "2026-12-15T11:10:08.974+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "6210b26202b5acc6f434f659f410b4880b01f0d843eccf59a9c14fde862885e1"
+    },
+    {
+      "id": "path",
+      "utc": "2026-12-15T11:10:08.998+00:00",
+      "ended": "2026-12-15T11:10:09.774+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "20affcbfa8aec8283fea7c26114191e732a99da58fb4097dd3b7a0717d1788b1"
+    },
+    {
+      "id": "build-v3_resume.audits.Bits",
+      "utc": "2026-12-15T11:10:09.775+00:00",
+      "ended": "2026-12-15T11:10:10.710+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "0123aa570bb5988f4615ea4e264f5f490dc37aee28685ef5f10d3c6c1750414f"
+    },
+    {
+      "id": "export",
+      "utc": "2026-12-15T11:10:10.711+00:00",
+      "ended": "2026-12-15T11:10:11.737+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "accept-leanchecker",
+      "utc": "2026-12-15T11:10:11.759+00:00",
+      "ended": "2026-12-15T11:10:11.831+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-leanchecker-paranoid",
+      "utc": "2026-12-15T11:10:11.831+00:00",
+      "ended": "2026-12-15T11:10:11.906+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-lean4lean",
+      "utc": "2026-12-15T11:10:11.906+00:00",
+      "ended": "2026-12-15T11:10:11.981+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "4d6e3575788b08c2dcf39c0d3509ecce394d12746125bb6dc270004871b78bd4"
+    },
+    {
+      "id": "accept-con-leche",
+      "utc": "2026-12-15T11:10:11.981+00:00",
+      "ended": "2026-12-15T11:10:14.589+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "827386b1125166ef36372a3fa849e3b594af84a4c1f1a50118f8238ec823e8d3"
+    },
+    {
+      "id": "accept-con-ron",
+      "utc": "2026-12-15T11:10:14.590+00:00",
+      "ended": "2026-12-15T11:10:17.848+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "8687de31c477d70a3ef48d17b7110173d7052f8a999963f9e8b4ab8558a86401"
+    },
+    {
+      "id": "accept-nanoda_bin",
+      "utc": "2026-12-15T11:10:17.848+00:00",
+      "ended": "2026-12-15T11:10:17.868+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "reject-leanchecker",
+      "utc": "2026-12-15T11:10:17.868+00:00",
+      "ended": "2026-12-15T11:10:17.946+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "739a8ccdf88db77789058efe76e102c9220ae5613fc965052f05e3a88c57b300"
+    },
+    {
+      "id": "reject-leanchecker-paranoid",
+      "utc": "2026-12-15T11:10:17.946+00:00",
+      "ended": "2026-12-15T11:10:18.022+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "ba513d77922f62977693202e82f0761191a404978fb48197e6cc05d0eb4f9dab"
+    },
+    {
+      "id": "reject-lean4lean",
+      "utc": "2026-12-15T11:10:18.023+00:00",
+      "ended": "2026-12-15T11:10:18.097+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "c09685dd800aafb5b0dfcd35f49dc8359684caf6b1e3700931c66adb097f61eb"
+    },
+    {
+      "id": "reject-con-leche",
+      "utc": "2026-12-15T11:10:18.098+00:00",
+      "ended": "2026-12-15T11:10:20.698+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "ae0ec30f7405bcc91915141807c8042f0827859bb410d40f37e286c69f5d9c77"
+    },
+    {
+      "id": "reject-con-ron",
+      "utc": "2026-12-15T11:10:20.698+00:00",
+      "ended": "2026-12-15T11:10:24.009+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "420f1f25c08f42a6a06600136efe91cd5304b7e9572090efeac31940de0c0fad"
+    },
+    {
+      "id": "reject-nanoda_bin",
+      "utc": "2026-12-15T11:10:24.009+00:00",
+      "ended": "2026-12-15T11:10:24.029+00:00",
+      "status": 101,
+      "expected": "reject",
+      "log_sha256": "886631f887c052d758f711a8bd15aa0909e99ed8ba7e32c4893fa7646f7b6281"
+    },
+    {
+      "id": "fresh",
+      "utc": "2026-12-15T11:10:24.030+00:00",
+      "ended": "2026-12-15T11:10:59.046+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ff538b81284d861dfc2e8acccbbc91d7de769316f64b7cb6e4cbd33fa416d5e2"
+    }
+  ],
+  "versions": {
+    "utc": "2026-12-15T11:10:08.836+00:00",
+    "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "system": "Darwin 25.4.0 arm64",
+    "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lake": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "tools": {
+      "lean": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
+      "lake": "a0e516de0ba03a26cb90c80f06666022ef9de3f0943f8b26e9b902d229b43ebe",
+      "leanexport": "f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897",
+      "leanchecker": "30ef5b70a29002c8835d6a44979876daad8c75380b7a95c05720750f403a0092",
+      "leanchecker-paranoid": "668a0fbbd98996db5b1ef210386baf2304ad37562893625e105810e531b5c481",
+      "lean4lean": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "con-leche": "58dec62973c706787b42834f720f00b969f9862948bfc2b7ae6582e5fcb36c63",
+      "con-ron": "7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3",
+      "nanoda_bin": "85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c"
+    }
+  },
+  "original_driver_hash": "4459ae27f8eadb93aec8a46e2801f50991297a8e9c4b50931c65db566f8ba175"
+}

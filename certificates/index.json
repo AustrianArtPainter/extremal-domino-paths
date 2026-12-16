@@ -1,0 +1,3225 @@
+{
+  "trees": [
+    {
+      "board": [
+        4,
+        4
+      ],
+      "value": 15,
+      "splits": 1,
+      "leaves": 4,
+      "sha256": "2945d36853d13f758abe1090dbd2cf952210d3f1ac831fd5bef41bee1d3e9756",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        4,
+        5
+      ],
+      "value": 22,
+      "splits": 1,
+      "leaves": 4,
+      "sha256": "e4879b8292a44db7d128354ce85108fade321c0ab747660561601dd9dc612ea7",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        5,
+        5
+      ],
+      "value": 34,
+      "splits": 1,
+      "leaves": 4,
+      "sha256": "0fad453548798c22519c937d8f4ceff01cf70106cce91c8e02698cc0e7ff58b8",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        5,
+        6
+      ],
+      "value": 56,
+      "splits": 2,
+      "leaves": 7,
+      "sha256": "058d12732062eb8dcc149f6d6f175fde9d9c3e34f9caa79d43c579cda84a1f85",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        6,
+        6
+      ],
+      "value": 84,
+      "splits": 5,
+      "leaves": 16,
+      "sha256": "d1c8c638f2c6de327c9ebe03ade1021bb52e62bf4aa521876736dae0ba74e148",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        6,
+        7
+      ],
+      "value": 130,
+      "splits": 3,
+      "leaves": 10,
+      "sha256": "d022819e3ba40f653f349c5e6d45e5e108e3b81c1ad5ebdb3fa5341c8a23985a",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        7,
+        7
+      ],
+      "value": 200,
+      "splits": 15,
+      "leaves": 46,
+      "sha256": "f3782c5119747873e15530ad53d7f9cc928946f4c52bd0f899320f5357cfa4f0",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        7,
+        8
+      ],
+      "value": 330,
+      "splits": 3,
+      "leaves": 10,
+      "sha256": "1a3af5eabdafb1d39aad268e123a79f3aef4deb446d667eb1fc1b3cc4b74dc76",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        8,
+        8
+      ],
+      "value": 495,
+      "splits": 27,
+      "leaves": 82,
+      "sha256": "41801c8a6ba543524bc61486e8c08d90e6e7542adbe8bf562b5dbdab210466bb",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        8,
+        9
+      ],
+      "value": 791,
+      "splits": 4,
+      "leaves": 13,
+      "sha256": "8f4746f4158c8ca3e874ab5deec33b45806af37eb370e57fac636484e835bbd8",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        9,
+        9
+      ],
+      "value": 1211,
+      "splits": 51,
+      "leaves": 154,
+      "sha256": "eecf972caa82780a455f1bfc9d8fd8d0942f87d594a1e2ff5ddbcb3823410411",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        9,
+        10
+      ],
+      "value": 2002,
+      "splits": 9,
+      "leaves": 28,
+      "sha256": "12558b4e803ebdd8ce91570cfd16acf6e5b3ea7ed690f13a3be86f4d57b1fbf7",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        10,
+        10
+      ],
+      "value": 3003,
+      "splits": 163,
+      "leaves": 490,
+      "sha256": "3f0fbc8271d96eb4a68026775d1e80297f03a988486c54ae414485dc84a7ef93",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        10,
+        11
+      ],
+      "value": 4900,
+      "splits": 10,
+      "leaves": 31,
+      "sha256": "7af3015ef9dcddbe3e47a1e3356693c9b47e0df7067efe9f1c433bc0da30a4e8",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        11,
+        11
+      ],
+      "value": 7476,
+      "splits": 289,
+      "leaves": 868,
+      "sha256": "a8ee6f004bc876f3cf325ffd8b72b494009a9db182225a8a7be718aae1fe8cd4",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        11,
+        12
+      ],
+      "value": 12376,
+      "splits": 18,
+      "leaves": 55,
+      "sha256": "bef69703179251aba5ba267caf91a766077db44d1ff4e37d1713fa2561deee27",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        12,
+        12
+      ],
+      "value": 18666,
+      "splits": 685,
+      "leaves": 2056,
+      "sha256": "6c5bf779749a9aad08cba516fb50994bf374ffbd8bbbdaca1c62ff7b7a7d383f",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        12,
+        13
+      ],
+      "value": 30738,
+      "splits": 100,
+      "leaves": 301,
+      "sha256": "9045f4dfba8d0c565300aa8e804f36dbc4caafa44b339a21a3bc67b62fc856fe",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        12,
+        14
+      ],
+      "value": 50388,
+      "splits": 45,
+      "leaves": 136,
+      "sha256": "65708b218539a2e91f6abfb5bea3aabc7cff48b5389977df74038e5673cfd1e3",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        13,
+        13
+      ],
+      "value": 46782,
+      "splits": 1335,
+      "leaves": 4006,
+      "sha256": "245ef20e12945a611a288ab60b4f3819d772b86310f53dcb276e3b8b97667228",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        13,
+        14
+      ],
+      "value": 77520,
+      "splits": 56,
+      "leaves": 169,
+      "sha256": "60bdbd33d294dee869839684615cba4341ddebd836ba6ed0144973369ebd7d83",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        14,
+        14
+      ],
+      "value": 118008,
+      "splits": 3305,
+      "leaves": 9916,
+      "sha256": "704c429ee7799e9a3cd4679810e67019e2e79da82f7b75c047010fb459257ccd",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        14,
+        15
+      ],
+      "value": 194634,
+      "splits": 143,
+      "leaves": 430,
+      "sha256": "e74b22a2848051c1148eb417d34ef903eb35cef9d78474cba25afe73bc1c6604",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        14,
+        16
+      ],
+      "value": 319770,
+      "splits": 49,
+      "leaves": 148,
+      "sha256": "0b0d8d06d911f034262786ca4d077cb61bf722edb7f190f2cd90cc32ee477163",
+      "utc": "2026-12-15T11:39:06.676+00:00",
+      "mirrored_leaves": 0
+    },
+    {
+      "board": [
+        15,
+        15
+      ],
+      "value": 298020,
+      "splits": 4796,
+      "leaves": 14387,
+      "sha256": "54a12de8d015d5492f45a9b239508834955b6c383b270ebd51a5470d1d182b05",
+      "utc": "2026-12-15T12:16:34.282+00:00",
+      "mirrored_leaves": 14387,
+      "in_sha256": "8f597b49a9e5ec136775fffcacf809b5866bd0275e53011f5f30cb939ceb3761",
+      "input_sha256": "67b2e59586df1fe094a90bbd45c362b84e1f09d0c5ac90f4b9551dacc5962585"
+    },
+    {
+      "board": [
+        15,
+        16
+      ],
+      "value": 490314,
+      "splits": 473,
+      "leaves": 1420,
+      "sha256": "8b41ba8300b5398dba197331b237922121affe70ee17eeef49b64ccfe67ef5a5",
+      "utc": "2026-12-15T12:16:34.482+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "95569d188e15446664be1ee4b50e47fe5af089645dad4ff1a5ad42b3c0fcb5a7",
+      "input_sha256": "475662f0ad01bf8f645070b92699202d3e980a37136b91632c5c3f42970deb37"
+    },
+    {
+      "board": [
+        15,
+        17
+      ],
+      "value": 801592,
+      "splits": 48,
+      "leaves": 145,
+      "sha256": "6a430b75bcd55682c7a64880ab82978a205dd8690d53de1bb51d01ed55a54c98",
+      "utc": "2026-12-15T12:16:34.514+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "1913a666d3b5401c7939e073e4c19d4cef40d54edfcd8db698e11246929ffffe",
+      "input_sha256": "14559db236db19dbb9655c9aff86234bf7bedce2b0745f7a09ad5452b286adc8"
+    },
+    {
+      "board": [
+        16,
+        16
+      ],
+      "value": 753599,
+      "splits": 16803,
+      "leaves": 50408,
+      "sha256": "4429d72e6b77ed532dcac27f702f58bde25671c5e127325946e5bb5d0afe9653",
+      "utc": "2026-12-15T12:16:56.280+00:00",
+      "mirrored_leaves": 50408,
+      "in_sha256": "09d11bb904837f8e731c4ce3263eea64af08de8dd8a9141473e13876044f41f1",
+      "input_sha256": "8beff79bbd2af5c9dbec98e787200a0b14a3962ed58aa704f8626c18fcef95bb"
+    },
+    {
+      "board": [
+        16,
+        17
+      ],
+      "value": 1241383,
+      "splits": 459,
+      "leaves": 1378,
+      "sha256": "58612fabcb28a33974641ade57d53370fcfaa34bf22706ab7ab7985f2d6990b9",
+      "utc": "2026-12-15T12:16:56.531+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "14a1ea1fb97f599aadd3c1a0b6989d298495bcd96d4951650ffa6990e0c5f225",
+      "input_sha256": "0c91887b2112d3a8c2bae85b6da46413e678f12e4f67d66cb74833084bd51148"
+    },
+    {
+      "board": [
+        16,
+        18
+      ],
+      "value": 2042975,
+      "splits": 50,
+      "leaves": 151,
+      "sha256": "23117157e0f3b923267b052dcd1142d3ffe2eec41bd9a08d8a6a2c2352aa3958",
+      "utc": "2026-12-15T12:16:56.577+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "74fa42fea9c287b07e79230aaeb778015fd7b687d2c75de0465dbf06b19306c6",
+      "input_sha256": "6a6e9332b19adc2dab98334970914a6ed949780a4361df62acca52f35b6770a6"
+    },
+    {
+      "board": [
+        17,
+        17
+      ],
+      "value": 1911633,
+      "splits": 42498,
+      "leaves": 127493,
+      "sha256": "1e665194e7e52da6a6cac7c5befc5cb421a89cd7c24458a496e118d15e2a4ccf",
+      "utc": "2026-12-15T12:17:58.565+00:00",
+      "mirrored_leaves": 127493,
+      "in_sha256": "84f22514ef679f4ec50f2fae9ecc9288dc664ffc1cbf57b97fdcabdf30cb24a2",
+      "input_sha256": "a5d0d0bd70db5be19d9ef0ffed0ee3aca8117f5e9b4bcef6b0521a86d3f87a38"
+    },
+    {
+      "board": [
+        17,
+        18
+      ],
+      "value": 3145572,
+      "splits": 1016,
+      "leaves": 3049,
+      "sha256": "fdbd52c41a3053da3931e31bf54884128e46e1b6ae42c20a7cee73b24e9929dd",
+      "utc": "2026-12-15T12:17:59.413+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "b3c28eafdb9d2eda984e1670a64c6f31281b124f330b455e44e5d2e05c497845",
+      "input_sha256": "e478b306c9bdd67a317f697e99a82ec409fe5753db20fed2af4dfbe9aa319c17"
+    },
+    {
+      "board": [
+        17,
+        19
+      ],
+      "value": 5159726,
+      "splits": 120,
+      "leaves": 361,
+      "sha256": "2741910e010c654c2bc85daf5e4d65117500627e365341ca241009394afc64ee",
+      "utc": "2026-12-15T12:17:59.520+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "baf9e72c5230e06e9dab402660becac26495524736477f148814675d57d52392",
+      "input_sha256": "2afa295ceb9d33870e978191215c3fe988473e0889450ac26f8753c84c0a1987"
+    },
+    {
+      "board": [
+        18,
+        18
+      ],
+      "value": 4863027,
+      "splits": 87905,
+      "leaves": 263714,
+      "sha256": "0ad1e0cb7b0e9bf0d11d7e1d691f5a16507702129b92f4cda2d5683cbf8ab263",
+      "utc": "2026-12-15T12:20:44.070+00:00",
+      "mirrored_leaves": 263714,
+      "in_sha256": "be1c2fe247b5990bbd941872a2d4e6d10a533e5f1364cda62282caf77a692ae2",
+      "input_sha256": "eeb5fd1407869084fbaec54f5b72adc07f198f9cb20a3b3c753d40127a252d6a"
+    },
+    {
+      "board": [
+        17,
+        20
+      ],
+      "value": 8436285,
+      "splits": 83,
+      "leaves": 250,
+      "sha256": "2c433a331ab88de0670fd06d97699d1da6467ee0b0af6b265460e8f47b94c6bd",
+      "utc": "2026-12-15T12:20:44.202+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "cedf5e77526fd47923a1392b39692cc614064808702d49f1018616d050809e66",
+      "input_sha256": "7637e941855705095103b11f25f4a716bf625184c0ddbdcce745cc328afe1722"
+    },
+    {
+      "board": [
+        18,
+        19
+      ],
+      "value": 7977668,
+      "splits": 3369,
+      "leaves": 10108,
+      "sha256": "c370841a4e3848ca1c994d9bff28107803e44b256100905e4f6c71e0ab5c5d8e",
+      "utc": "2026-12-15T12:20:47.818+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "1ce8011ad436a364215358604eedd61a0fa9e629534aa8c95205ce85f63bf58f",
+      "input_sha256": "01e950b05bd551ad64271edf56c3fe9f2755a3d6a58384d9f5ca05a6095a838a"
+    },
+    {
+      "board": [
+        18,
+        20
+      ],
+      "value": 13123110,
+      "splits": 87,
+      "leaves": 262,
+      "sha256": "af18c0270bf0ab2f5ea6b5ed8eaa7e8d59cb37e3d8b8d7b9ed6e01d0d8b1fe38",
+      "utc": "2026-12-15T12:20:47.957+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "b76620343658fc7673cb0aed37867f5e52ae0d6e3b23242f2d7a6838d9a81aa5",
+      "input_sha256": "f5504d6939922acc690293838970ef3af73faeb387ce49051fac215b1ddda7e3"
+    },
+    {
+      "board": [
+        18,
+        21
+      ],
+      "value": 21280337,
+      "splits": 73,
+      "leaves": 220,
+      "sha256": "3466d8c9b2677c03edef173e0edfb3b5a1343290a4d1ae507bcfdf63daa58f65",
+      "utc": "2026-12-15T12:20:48.065+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "f5857d125a27185492b986fec89163f8bc9487f68567ed4287337d35cf58c83a",
+      "input_sha256": "5bf6090bb43904685ff1e603d3396e8181a1f77722be30a1e1d735de9185a9db"
+    },
+    {
+      "board": [
+        19,
+        19
+      ],
+      "value": 12378210,
+      "splits": 193818,
+      "leaves": 581453,
+      "sha256": "6bde4bf6be7a31fe5fbaebff0bb2a1284f70f2455aa7de405c797f4bd4109e15",
+      "utc": "2026-12-15T12:45:44.406+00:00",
+      "mirrored_leaves": 581453,
+      "in_sha256": "16e3bac1e1da81a146576383e8c4e2be129af0bc30145dd9c931f9e17c011e6d",
+      "input_sha256": "47618c7bdfe74cefebc8051a9a6d2ab8af4abbef0f530b8b0bfce436ded82793"
+    },
+    {
+      "board": [
+        19,
+        20
+      ],
+      "value": 20297889,
+      "splits": 10115,
+      "leaves": 30346,
+      "sha256": "9a610ee851e0b966bb283fdec3ec6bdd361361477a41664c05bcde9efa1b918b",
+      "utc": "2026-12-15T12:46:02.165+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "5a270163f4fb5c9b1a5c1ee7e5689cb8fb8740e8940acda8624cd062b1e9f15e",
+      "input_sha256": "bbf4ac11e0aacf3573627bc82f471e8bcb2b311979054ec49f8772b3b0667693"
+    },
+    {
+      "board": [
+        19,
+        21
+      ],
+      "value": 33346963,
+      "splits": 127,
+      "leaves": 382,
+      "sha256": "72cfa27142c74e7e4141e8c218b4ee560a7a38d4bcb32bf2e3e9261f8934deba",
+      "utc": "2026-12-15T12:46:02.466+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "e95afd2dc260d27b1bed789d0246cbc8c328be22eb29ca618a7e03250c2d1e17",
+      "input_sha256": "44c42320d9a43b8b187b734804a19676dc72501d1ee8de2ece30d9203ff3ffab"
+    },
+    {
+      "board": [
+        19,
+        22
+      ],
+      "value": 54627300,
+      "splits": 86,
+      "leaves": 259,
+      "sha256": "af47b0f8c009e80a5f85670a9c7a1374dc62372a0c88c7d1f8c68bf404ab4c37",
+      "utc": "2026-12-15T12:46:02.676+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "6499c3c58b05eb67fbfd3b3ac390ef844de8b54ca94dbe847828e079bd8b4725",
+      "input_sha256": "d151f0433e706acbf40061b23f22e23c96a844a62db6c8de8b468cc575af86e1"
+    },
+    {
+      "board": [
+        20,
+        20
+      ],
+      "value": 31530879,
+      "splits": 138029,
+      "leaves": 414086,
+      "sha256": "46cb33e754c05c9a90edaecfd809954d029c2e9eec79dd79372715f8a616a687",
+      "utc": "2026-12-15T14:44:26.504+00:00",
+      "mirrored_leaves": 414086,
+      "in_sha256": "12169a9334ac5cd46c3d94534dcf32a6646533d309ab2399def323eb0dba0317",
+      "input_sha256": "6e677a8daf599bca616e7b0d2346aa6b37832bc4715022121a8cf1e1a2001063"
+    },
+    {
+      "board": [
+        20,
+        21
+      ],
+      "value": 51750289,
+      "splits": 13526,
+      "leaves": 40579,
+      "sha256": "88d5b1bf9bb70ac3f94de9f2698fd50edf241855c052cf871051b6f5b4dbe06c",
+      "utc": "2026-12-15T14:44:35.537+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "8b92996874eb2b26aed574ff0583a0c262354cb74b5afa3eba34695ef214cb6c",
+      "input_sha256": "25c34de6c27a7f040dd8eddfa8542439d4cfc012d96ae886b8440f5e03ff2235"
+    },
+    {
+      "board": [
+        20,
+        22
+      ],
+      "value": 84793281,
+      "splits": 962,
+      "leaves": 2887,
+      "sha256": "818d330416449193992d36729538065bf0c364c03389616946eba58eb1aefc8c",
+      "utc": "2026-12-15T14:44:36.156+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "530d9b628596ebcf792382852980504c5067cf5ee92cb482ab4bf032b3181368",
+      "input_sha256": "5bd40cda1f63af7574bb66e002c879dd93e27dd0e0a628faf0b7ddf5fd7eba9d"
+    },
+    {
+      "board": [
+        20,
+        23
+      ],
+      "value": 138559096,
+      "splits": 273,
+      "leaves": 820,
+      "sha256": "09c61f33fd37bcad786319b6fcc506155d8882788b9c3e6ea2a297778816634c",
+      "utc": "2026-12-15T14:44:36.350+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "3bf81fae14dd7b63358a1aef447dac115ae8a3905d18b3396daaeee1d3ee52c5",
+      "input_sha256": "31f3ee3e2c33e36963809ded7f4336a65af104923ee03c859cc74a1b00d2e6c6"
+    },
+    {
+      "board": [
+        20,
+        24
+      ],
+      "value": 225792840,
+      "splits": 140,
+      "leaves": 421,
+      "sha256": "83eb70f6f4e31ccebe8cd8ea712f0e34b7fa5867acf0b303978659d38f860a01",
+      "utc": "2026-12-15T14:44:36.474+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "f4c990bd9249fdbd2af1032043660ac297f1c61df0f153993a4415bac398051c",
+      "input_sha256": "ac8fa652731bcf794e0d49b2ec71fb6068937070b31f9699f5f6ca500d06e1f6"
+    },
+    {
+      "board": [
+        21,
+        21
+      ],
+      "value": 80541228,
+      "splits": 245477,
+      "leaves": 736430,
+      "sha256": "c35f8d347b96de9cc2cbc5e314fa36b648ce7ce0aac62279807ed811b82c5e03",
+      "utc": "2026-12-15T14:34:35.759+00:00",
+      "mirrored_leaves": 736430,
+      "in_sha256": "ff60132b8adda49fa44cf6fcdccc2288e49b80571a4070bf4938c11243b5d43b",
+      "input_sha256": "ff29e32c68115bd636ac5b64f54a7b4876fa8e233f11a6482c9352fa34c6c12b"
+    },
+    {
+      "board": [
+        21,
+        22
+      ],
+      "value": 131985152,
+      "splits": 28631,
+      "leaves": 85894,
+      "sha256": "92c47c223e76de2e435c7b6ca0b35a41a757b65834331272dcac12dfa5a97e41",
+      "utc": "2026-12-15T14:35:49.348+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "76f33ed1936e133e6e52ebd7c34545e510407ebd633909cedc1d986ece5ad960",
+      "input_sha256": "d42e15c6f0c48b29c378b6ec4e521b5f31f19845ceeb7ed9b83b3cc67221c57c"
+    },
+    {
+      "board": [
+        21,
+        23
+      ],
+      "value": 216258224,
+      "splits": 1233,
+      "leaves": 3700,
+      "sha256": "b4a0c76393981c6aea08f12b26eafda8be280128b63651539e3a27462a1a8234",
+      "utc": "2026-12-15T14:35:52.545+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "c459584f862ba6ee4eda895d41748b58c066b722bfd4c2e98febb700270e9458",
+      "input_sha256": "7d26193128b10b67fb41452a8ada5456fc104110d0bf6321e8627c24af6589d1"
+    },
+    {
+      "board": [
+        21,
+        24
+      ],
+      "value": 354817320,
+      "splits": 151,
+      "leaves": 454,
+      "sha256": "b2cdfd2bdf86f386aa405107f82cad632bf161be15f0daa71a43922f15a1d7f8",
+      "utc": "2026-12-15T14:35:53.055+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "416b8c7e489131e4425781732971efaddf9eefa9b05b2b4edba7e1079a34065e",
+      "input_sha256": "bfb1a85c8f2ee6a71fdf682e79e7a199a52ba7b7799d1fedc4e339f159d10f84"
+    },
+    {
+      "board": [
+        22,
+        22
+      ],
+      "value": 205970021,
+      "splits": 470592,
+      "leaves": 1411775,
+      "sha256": "127a797240d178c2a1ecad9b65bb732e90e0c3d529b7f2282d60822fed3bbd11",
+      "utc": "2026-12-15T14:49:28.544+00:00",
+      "mirrored_leaves": 1411775,
+      "in_sha256": "a61b6dced016e6b5f4a0a3b076f99b858d85c34eb2acdc8f43c276662644b064",
+      "input_sha256": "84bba93d123bea1e1021df055db814a536d1e9e3a7bf08ca11ee9f59ba4f57cb"
+    },
+    {
+      "board": [
+        22,
+        23
+      ],
+      "value": 336757869,
+      "splits": 70372,
+      "leaves": 211117,
+      "sha256": "14547008b1f5b44eaaf08b9d61aa506cc9c15519e59f2d7186ed06a47c8d80e6",
+      "utc": "2026-12-15T14:50:43.970+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "3b60a48f0766376fe1705b356fcc421d3b89025fdece2306feeeb69c0d88c43f",
+      "input_sha256": "0060f57a22dd2e0ad8169f458f0aa81ef4e754c3396e8f45befd496962c0f4da"
+    },
+    {
+      "board": [
+        22,
+        24
+      ],
+      "value": 552423841,
+      "splits": 2621,
+      "leaves": 7864,
+      "sha256": "85898b100a2e09115f6e5412beb8373bf4cbeac466cd00cd79abdd95f2c92f85",
+      "utc": "2026-12-15T14:50:46.705+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "eeceed7bf2c2f9a5d3de702cbf22ae92ba21dff700167c138415159432334a62",
+      "input_sha256": "80e930b9b4cfbe18b6eec49c7cfd5aafe881149af2f50a1d948a497e75600dd5"
+    },
+    {
+      "board": [
+        22,
+        25
+      ],
+      "value": 904216808,
+      "splits": 326,
+      "leaves": 979,
+      "sha256": "3cd89807c3416548938cf5540d14a72254e270e3670681377aad0159ed36e701",
+      "utc": "2026-12-15T14:50:47.136+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "c1a846c3ac6274abd62342a0fe5d5ddbbe120771647c9791f89d2c48d6a3e6b6",
+      "input_sha256": "955a12288f2fb6047724c1c61491530417e955af5c568c6ecfee11ff84b686b2"
+    },
+    {
+      "board": [
+        22,
+        26
+      ],
+      "value": 1476337800,
+      "splits": 163,
+      "leaves": 490,
+      "sha256": "1cc7cd913b3a930dfea3bb4b467c3692ef146708220c6a71d3ae39050683af72",
+      "utc": "2026-12-15T14:50:47.354+00:00",
+      "mirrored_leaves": 0,
+      "in_sha256": "9153ad8120ae904765b76b92c3cb0e58243d411d9ff8b29342090ed92a0dcea4",
+      "input_sha256": "1953cd39e1718b136f69af4a374c2ec7e5d3c3636e33e149295ab3404dc4f508"
+    }
+  ],
+  "placements": [
+    {
+      "board": [
+        15,
+        15
+      ],
+      "value": 298020,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        16
+      ],
+      "value": 490314,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        15,
+        17
+      ],
+      "value": 801592,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        16
+      ],
+      "value": 753599,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        2,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        18
+      ],
+      "value": 1307504,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        17
+      ],
+      "value": 1241383,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        15,
+        19
+      ],
+      "value": 2035176,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        18
+      ],
+      "value": 2042975,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        17
+      ],
+      "value": 1911633,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        20
+      ],
+      "value": 3268760,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        19
+      ],
+      "value": 3276559,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        18
+      ],
+      "value": 3145572,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        0
+      ]
+    },
+    {
+      "board": [
+        15,
+        21
+      ],
+      "value": 4880668,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        20
+      ],
+      "value": 5311735,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        19
+      ],
+      "value": 5159726,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        18
+      ],
+      "value": 4863027,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        2,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        22
+      ],
+      "value": 7726160,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        21
+      ],
+      "value": 8157227,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        20
+      ],
+      "value": 8436285,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        19
+      ],
+      "value": 7977668,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        23
+      ],
+      "value": 11132264,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        22
+      ],
+      "value": 13037895,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        21
+      ],
+      "value": 13316953,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        20
+      ],
+      "value": 13123110,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        19
+      ],
+      "value": 12378210,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        2,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        24
+      ],
+      "value": 17383860,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        23
+      ],
+      "value": 19289491,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        22
+      ],
+      "value": 21474180,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        21
+      ],
+      "value": 21280337,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        20
+      ],
+      "value": 20297889,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        0
+      ]
+    },
+    {
+      "board": [
+        15,
+        25
+      ],
+      "value": 24287212,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        24
+      ],
+      "value": 30421755,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        23
+      ],
+      "value": 32606444,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        22
+      ],
+      "value": 34597290,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        21
+      ],
+      "value": 33346963,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        20
+      ],
+      "value": 31530879,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        26
+      ],
+      "value": 37442160,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        25
+      ],
+      "value": 43576703,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        24
+      ],
+      "value": 51895935,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        23
+      ],
+      "value": 53886781,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        22
+      ],
+      "value": 54627300,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        21
+      ],
+      "value": 51750289,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        27
+      ],
+      "value": 50922986,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        26
+      ],
+      "value": 67863915,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        25
+      ],
+      "value": 76183147,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        24
+      ],
+      "value": 86493225,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        23
+      ],
+      "value": 87233744,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        22
+      ],
+      "value": 84793281,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        1
+      ]
+    },
+    {
+      "board": [
+        21,
+        21
+      ],
+      "value": 80541228,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        2,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        28
+      ],
+      "value": 77558760,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        27
+      ],
+      "value": 94499689,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        26
+      ],
+      "value": 119759850,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        25
+      ],
+      "value": 130069928,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        24
+      ],
+      "value": 141120525,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        23
+      ],
+      "value": 138559096,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        22
+      ],
+      "value": 131985152,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        1,
+        0
+      ]
+    },
+    {
+      "board": [
+        15,
+        29
+      ],
+      "value": 103020253,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        28
+      ],
+      "value": 145422675,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        27
+      ],
+      "value": 170682836,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        26
+      ],
+      "value": 206253075,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        25
+      ],
+      "value": 217303672,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        24
+      ],
+      "value": 225792840,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        23
+      ],
+      "value": 216258224,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        22
+      ],
+      "value": 205970021,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        30
+      ],
+      "value": 155117520,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        29
+      ],
+      "value": 197519942,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        28
+      ],
+      "value": 265182525,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        27
+      ],
+      "value": 300752764,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        26
+      ],
+      "value": 347373600,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        25
+      ],
+      "value": 355862768,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        24
+      ],
+      "value": 354817320,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        23
+      ],
+      "value": 336757869,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        2,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        31
+      ],
+      "value": 201780224,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        30
+      ],
+      "value": 300540195,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        29
+      ],
+      "value": 368202778,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        28
+      ],
+      "value": 471435600,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        27
+      ],
+      "value": 518056436,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        26
+      ],
+      "value": 573166440,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        25
+      ],
+      "value": 572120992,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        24
+      ],
+      "value": 552423841,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        1
+      ]
+    },
+    {
+      "board": [
+        15,
+        32
+      ],
+      "value": 300540195,
+      "witness": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "board": [
+        16,
+        31
+      ],
+      "value": 399300166,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        30
+      ],
+      "value": 565722720,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        29
+      ],
+      "value": 668955542,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        28
+      ],
+      "value": 818809200,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        27
+      ],
+      "value": 873919204,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        26
+      ],
+      "value": 927983760,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        25
+      ],
+      "value": 904216808,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "board": [
+        16,
+        32
+      ],
+      "value": 601080390,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        17,
+        31
+      ],
+      "value": 767502944,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        30
+      ],
+      "value": 1037158320,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        29
+      ],
+      "value": 1187011978,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        28
+      ],
+      "value": 1391975640,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        27
+      ],
+      "value": 1446040196,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        26
+      ],
+      "value": 1476337800,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "board": [
+        17,
+        32
+      ],
+      "value": 1166803110,
+      "witness": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "board": [
+        18,
+        31
+      ],
+      "value": 1436458486,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        30
+      ],
+      "value": 1855967520,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        29
+      ],
+      "value": 2060931182,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        28
+      ],
+      "value": 2319959400,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        27
+      ],
+      "value": 2350257004,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "board": [
+        18,
+        32
+      ],
+      "value": 2203961430,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        19,
+        31
+      ],
+      "value": 2623470464,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        30
+      ],
+      "value": 3247943160,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        29
+      ],
+      "value": 3506971378,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        28
+      ],
+      "value": 3796297200,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "board": [
+        19,
+        32
+      ],
+      "value": 4059928950,
+      "witness": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "board": [
+        20,
+        31
+      ],
+      "value": 4684401646,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        30
+      ],
+      "value": 5567902560,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        29
+      ],
+      "value": 5857228382,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "board": [
+        20,
+        32
+      ],
+      "value": 7307872110,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        21,
+        31
+      ],
+      "value": 8191373024,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        30
+      ],
+      "value": 9364199760,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "board": [
+        21,
+        32
+      ],
+      "value": 12875774670,
+      "witness": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "board": [
+        22,
+        31
+      ],
+      "value": 14048601406,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "board": [
+        22,
+        32
+      ],
+      "value": 22239974430,
+      "witness": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ]
+    }
+  ],
+  "merged": {
+    "utc": "2026-12-15T14:51:01.218+00:00",
+    "result": "PASS",
+    "base": 390,
+    "direct": 84,
+    "trees": 32,
+    "predecessor_entries": 7679,
+    "added": 116,
+    "even_area": 86,
+    "nonstandard": 16,
+    "max_width": 22,
+    "finite_height": 32
+  }
+}

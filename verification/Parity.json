@@ -1,0 +1,639 @@
+{
+  "group": "Parity",
+  "verified_utc": "2026-12-15T14:53:37.994+00:00",
+  "order": [
+    "v3_resume.Grid.Core",
+    "v3_resume.Grid.Steps",
+    "v3_resume.Grid.Paths",
+    "v3_resume.Grid.Cut",
+    "v3_resume.Grid.Strips",
+    "v3_resume.Grid.Branches",
+    "v3_resume.Grid.Opposite",
+    "v3_resume.Grid.ConvCore",
+    "v3_resume.Grid.Rough",
+    "v3_resume.Grid.ConvBound",
+    "v3_resume.Grid.Potential",
+    "v3_resume.Grid.LongEven",
+    "v3_resume.Grid.Rigidity",
+    "v3_resume.Grid.Layout",
+    "v3_resume.Grid.Support",
+    "v3_resume.Grid.Area",
+    "v3_resume.Grid.Reach",
+    "v3_resume.Grid.Borders",
+    "v3_resume.Grid.Alive",
+    "v3_resume.Grid.Color",
+    "v3_resume.Grid.OddNumbers",
+    "v3_resume.Grid.OddBase",
+    "v3_resume.Grid.OddLocal",
+    "v3_resume.Grid.OddSharper",
+    "v3_resume.Grid.OddInduction",
+    "v3_resume.Grid.OddFive",
+    "v3_resume.Grid.OddQ",
+    "v3_resume.Grid.OddCorner",
+    "v3_resume.Grid.OddFour",
+    "v3_resume.Grid.OddQFour",
+    "v3_resume.Grid.Caps",
+    "v3_resume.Grid.OddEnds",
+    "v3_resume.Grid.Long",
+    "v3_resume.Grid.Seam",
+    "v3_resume.Grid.MSE",
+    "v3_resume.Grid.Parity",
+    "v3_resume.audits.Parity"
+  ],
+  "axioms_by_target": {
+    "Grid.Board.Tiling.allEven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Walk.area_reflect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Grid.Board.outsideSE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.every_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.Back.same_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.cell_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Grid.Board.recover_tiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Family.EvenAreas.of_layout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Family.Maximal.parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Family.Maximal.layout_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Family.Maximal.cover_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Best.maximal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.parity_criterion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.mse_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exporter": {
+    "sha256": "aae57ff625e47ed8b8d7acdc8248bd68fff488cf20eb7847808ae467e67bf9aa",
+    "bytes": 26204067,
+    "targets": [
+      "Grid.Board.Tiling.allEven",
+      "Grid.Walk.area_reflect",
+      "Grid.Board.outsideSE",
+      "Grid.Board.every_point",
+      "Grid.Board.Back.same_parity",
+      "Grid.Board.cell_odd",
+      "Grid.Board.recover_tiling",
+      "Grid.Family.EvenAreas.of_layout",
+      "Grid.Family.Maximal.parity",
+      "Grid.Family.Maximal.layout_iff",
+      "Grid.Family.Maximal.cover_iff",
+      "Grid.Best.maximal",
+      "Grid.parity_criterion",
+      "Grid.mse_parity"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "negative_sha256": "529595c20f8d839930eab0fda1e979e2260f52a115a424b85a3e0a3e55c2c5a6",
+    "mutation": {
+      "line": 167132,
+      "target": "Grid.Board.Tiling.allEven",
+      "original": 148795,
+      "invalid": 148607
+    },
+    "rows": {
+      "meta": 1,
+      "in": 35500,
+      "il": 92,
+      "ie": 47241,
+      "const": 8337,
+      "forallE": 32882,
+      "bvar": 54,
+      "app": 374627,
+      "inductive": 265,
+      "def": 1875,
+      "quot": 4,
+      "thm": 3315,
+      "axiom": 3,
+      "opaque": 2
+    }
+  },
+  "commands": [
+    {
+      "id": "host",
+      "utc": "2026-12-15T14:48:37.460+00:00",
+      "ended": "2026-12-15T14:48:37.467+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ca2316c5cc0223769928e339efe84f91c86033da50faee01b8246616230d95da"
+    },
+    {
+      "id": "lean",
+      "utc": "2026-12-15T14:48:37.467+00:00",
+      "ended": "2026-12-15T14:48:37.540+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ec3c7d48b6d993aa1b65e568d2f92a8c3a7309831f7cc90ae93938afb45cfb75"
+    },
+    {
+      "id": "lake",
+      "utc": "2026-12-15T14:48:37.541+00:00",
+      "ended": "2026-12-15T14:48:37.616+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "8c62ce15e83418b092c8f6a95b63dda816652ca483a9052d458cf85fbd21023d"
+    },
+    {
+      "id": "mathlib",
+      "utc": "2026-12-15T14:48:37.616+00:00",
+      "ended": "2026-12-15T14:48:37.637+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "3d006877f3a4ba74e3d140cf9b43f17d3f50f957bdcb7c349d93d374cd25adc9"
+    },
+    {
+      "id": "prefix",
+      "utc": "2026-12-15T14:48:37.638+00:00",
+      "ended": "2026-12-15T14:48:37.716+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "6210b26202b5acc6f434f659f410b4880b01f0d843eccf59a9c14fde862885e1"
+    },
+    {
+      "id": "path",
+      "utc": "2026-12-15T14:48:37.749+00:00",
+      "ended": "2026-12-15T14:48:39.126+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "3cc076f97c66a7ddd86c6e3b87e026e79d5882d309d72a589172ea9c8b986fd5"
+    },
+    {
+      "id": "build-v3_resume.Grid.Core",
+      "utc": "2026-12-15T14:48:39.128+00:00",
+      "ended": "2026-12-15T14:48:42.152+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Steps",
+      "utc": "2026-12-15T14:48:42.153+00:00",
+      "ended": "2026-12-15T14:48:45.013+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Paths",
+      "utc": "2026-12-15T14:48:45.014+00:00",
+      "ended": "2026-12-15T14:48:48.158+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Cut",
+      "utc": "2026-12-15T14:48:48.158+00:00",
+      "ended": "2026-12-15T14:48:51.966+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Strips",
+      "utc": "2026-12-15T14:48:51.968+00:00",
+      "ended": "2026-12-15T14:48:55.203+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Branches",
+      "utc": "2026-12-15T14:48:55.203+00:00",
+      "ended": "2026-12-15T14:48:57.985+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Opposite",
+      "utc": "2026-12-15T14:48:57.985+00:00",
+      "ended": "2026-12-15T14:49:00.518+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.ConvCore",
+      "utc": "2026-12-15T14:49:00.518+00:00",
+      "ended": "2026-12-15T14:49:03.232+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Rough",
+      "utc": "2026-12-15T14:49:03.233+00:00",
+      "ended": "2026-12-15T14:49:05.956+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.ConvBound",
+      "utc": "2026-12-15T14:49:05.957+00:00",
+      "ended": "2026-12-15T14:49:09.261+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Potential",
+      "utc": "2026-12-15T14:49:09.262+00:00",
+      "ended": "2026-12-15T14:49:12.676+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.LongEven",
+      "utc": "2026-12-15T14:49:12.677+00:00",
+      "ended": "2026-12-15T14:49:16.874+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Rigidity",
+      "utc": "2026-12-15T14:49:16.877+00:00",
+      "ended": "2026-12-15T14:49:20.758+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Layout",
+      "utc": "2026-12-15T14:49:20.759+00:00",
+      "ended": "2026-12-15T14:49:23.730+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Support",
+      "utc": "2026-12-15T14:49:23.731+00:00",
+      "ended": "2026-12-15T14:49:26.907+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Area",
+      "utc": "2026-12-15T14:49:26.908+00:00",
+      "ended": "2026-12-15T14:49:30.138+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Reach",
+      "utc": "2026-12-15T14:49:30.139+00:00",
+      "ended": "2026-12-15T14:49:33.442+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Borders",
+      "utc": "2026-12-15T14:49:33.443+00:00",
+      "ended": "2026-12-15T14:49:36.535+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Alive",
+      "utc": "2026-12-15T14:49:36.536+00:00",
+      "ended": "2026-12-15T14:49:39.581+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Color",
+      "utc": "2026-12-15T14:49:39.582+00:00",
+      "ended": "2026-12-15T14:49:43.539+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddNumbers",
+      "utc": "2026-12-15T14:49:43.541+00:00",
+      "ended": "2026-12-15T14:49:47.574+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddBase",
+      "utc": "2026-12-15T14:49:47.575+00:00",
+      "ended": "2026-12-15T14:49:50.560+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddLocal",
+      "utc": "2026-12-15T14:49:50.561+00:00",
+      "ended": "2026-12-15T14:49:53.687+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddSharper",
+      "utc": "2026-12-15T14:49:53.688+00:00",
+      "ended": "2026-12-15T14:49:57.233+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddInduction",
+      "utc": "2026-12-15T14:49:57.234+00:00",
+      "ended": "2026-12-15T14:50:00.746+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddFive",
+      "utc": "2026-12-15T14:50:00.746+00:00",
+      "ended": "2026-12-15T14:50:04.407+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddQ",
+      "utc": "2026-12-15T14:50:04.408+00:00",
+      "ended": "2026-12-15T14:50:06.992+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddCorner",
+      "utc": "2026-12-15T14:50:06.993+00:00",
+      "ended": "2026-12-15T14:50:09.739+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddFour",
+      "utc": "2026-12-15T14:50:09.739+00:00",
+      "ended": "2026-12-15T14:50:13.441+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddQFour",
+      "utc": "2026-12-15T14:50:13.442+00:00",
+      "ended": "2026-12-15T14:50:16.169+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Caps",
+      "utc": "2026-12-15T14:50:16.170+00:00",
+      "ended": "2026-12-15T14:50:19.088+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddEnds",
+      "utc": "2026-12-15T14:50:19.088+00:00",
+      "ended": "2026-12-15T14:50:22.344+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Long",
+      "utc": "2026-12-15T14:50:22.345+00:00",
+      "ended": "2026-12-15T14:50:25.449+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Seam",
+      "utc": "2026-12-15T14:50:25.450+00:00",
+      "ended": "2026-12-15T14:50:28.916+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.MSE",
+      "utc": "2026-12-15T14:50:28.917+00:00",
+      "ended": "2026-12-15T14:50:31.763+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Parity",
+      "utc": "2026-12-15T14:50:31.764+00:00",
+      "ended": "2026-12-15T14:50:34.639+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.audits.Parity",
+      "utc": "2026-12-15T14:50:34.640+00:00",
+      "ended": "2026-12-15T14:50:37.131+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ebb371329cd303376591e85e7bc720d52a75f4bf3e2e4ad454a1be7d05f7fbbd"
+    },
+    {
+      "id": "export",
+      "utc": "2026-12-15T14:50:37.169+00:00",
+      "ended": "2026-12-15T14:50:40.834+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "accept-leanchecker",
+      "utc": "2026-12-15T14:50:42.127+00:00",
+      "ended": "2026-12-15T14:50:45.701+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-leanchecker-paranoid",
+      "utc": "2026-12-15T14:50:45.701+00:00",
+      "ended": "2026-12-15T14:50:49.871+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-lean4lean",
+      "utc": "2026-12-15T14:50:49.872+00:00",
+      "ended": "2026-12-15T14:50:54.237+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "2f027a8f211891b8cfe15bd7f2dc417e74475c7d31f3123de99509413016656d"
+    },
+    {
+      "id": "accept-con-leche",
+      "utc": "2026-12-15T14:50:54.238+00:00",
+      "ended": "2026-12-15T14:50:57.439+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b0e474d7025dd9b176d492a398293d3f73fadfc59688485d9a3b0b3dddf9018e"
+    },
+    {
+      "id": "accept-con-ron",
+      "utc": "2026-12-15T14:50:57.440+00:00",
+      "ended": "2026-12-15T14:51:00.956+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "fa165cdcc7eebe13b9ca7f9975c1db015deeafedd12c13c9e381c25ca616bd06"
+    },
+    {
+      "id": "accept-nanoda_bin",
+      "utc": "2026-12-15T14:51:00.957+00:00",
+      "ended": "2026-12-15T14:51:01.785+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "reject-leanchecker",
+      "utc": "2026-12-15T14:51:01.785+00:00",
+      "ended": "2026-12-15T14:51:04.563+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "1509dd59d19693cb341e14a2aea6b7d6551305ff0762dcd86b3ace39e8f83493"
+    },
+    {
+      "id": "reject-leanchecker-paranoid",
+      "utc": "2026-12-15T14:51:04.565+00:00",
+      "ended": "2026-12-15T14:51:07.775+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "560c54764187a0b89a9513f77d16913526101d4b581d0249f46abeacf22fc1fb"
+    },
+    {
+      "id": "reject-lean4lean",
+      "utc": "2026-12-15T14:51:07.776+00:00",
+      "ended": "2026-12-15T14:51:11.242+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "5b9cc6aead92be0ed156eda162ebd668b1933cca588790d7f4f2abd8d76b8b63"
+    },
+    {
+      "id": "reject-con-leche",
+      "utc": "2026-12-15T14:51:11.243+00:00",
+      "ended": "2026-12-15T14:51:13.579+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "e8eb7f05690ecee18a78f5b938b8ced6e80621c2ef17278047ec24be5d40c3c6"
+    },
+    {
+      "id": "reject-con-ron",
+      "utc": "2026-12-15T14:51:13.580+00:00",
+      "ended": "2026-12-15T14:51:16.136+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "ab71902695d518e02a1b7ff27d32fe4609c4902a373a86351d2ea17c39c78535"
+    },
+    {
+      "id": "reject-nanoda_bin",
+      "utc": "2026-12-15T14:51:16.137+00:00",
+      "ended": "2026-12-15T14:51:17.007+00:00",
+      "status": 101,
+      "expected": "reject",
+      "log_sha256": "29027f7103a0c3923d8617febbfac02a0a0949e30e80de0702add83ddda88eda"
+    },
+    {
+      "id": "fresh",
+      "utc": "2026-12-15T14:51:17.036+00:00",
+      "ended": "2026-12-15T14:53:37.985+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "dda21af881c91d234996da5b0a1074c7cabce836ae44deeeaa18212b07242b53"
+    }
+  ],
+  "versions": {
+    "utc": "2026-12-15T14:48:37.460+00:00",
+    "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "system": "Darwin 25.4.0 arm64",
+    "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lake": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "tools": {
+      "lean": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
+      "lake": "a0e516de0ba03a26cb90c80f06666022ef9de3f0943f8b26e9b902d229b43ebe",
+      "leanexport": "f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897",
+      "leanchecker": "30ef5b70a29002c8835d6a44979876daad8c75380b7a95c05720750f403a0092",
+      "leanchecker-paranoid": "668a0fbbd98996db5b1ef210386baf2304ad37562893625e105810e531b5c481",
+      "lean4lean": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "con-leche": "58dec62973c706787b42834f720f00b969f9862948bfc2b7ae6582e5fcb36c63",
+      "con-ron": "7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3",
+      "nanoda_bin": "85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c"
+    }
+  },
+  "original_driver_hash": "4459ae27f8eadb93aec8a46e2801f50991297a8e9c4b50931c65db566f8ba175"
+}

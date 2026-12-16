@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this unbylined research report by title, version and URL. The name below is a project label."
+title: "Extremal Monotone Paths in Domino Tilings and Square-Free Grids"
+authors:
+  - name: "Extremal Domino Paths project"
+type: dataset
+version: "1.0.0"
+date-released: 2026-12-16
+repository-code: "https://github.com/AustrianArtPainter/extremal-domino-paths"
+url: "https://github.com/AustrianArtPainter/extremal-domino-paths/releases/tag/v1.0.0"
+abstract: "Companion research data, manuscript, Lean sources and exact interval certificates for monotone lattice paths in domino tilings and square-free grids. The report has no personal byline. Substantial AI contributions are disclosed."
+keywords:
+  - combinatorics
+  - lattice paths
+  - domino tilings
+  - proof certificates
+  - Lean

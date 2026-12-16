@@ -1,0 +1,82 @@
+\section{Formal verification and reproducibility}\label{sec:reproduce}
+The \repo{} contains the paper sources, data, Lean modules, a
+replay driver, and machine-readable audit summaries. The released
+theorems can be located by the following names in the namespace
+\code{Grid}. The audit files enumerate the exact declarations.
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Claim & Selected Lean declarations\\
+\midrule
+Square improvement and growth & \code{liu\_strict}, \code{liu12}, \code{liu\_bounds}, \code{liu\_growth}\\
+Exact square transition & \code{liu\_exact\_threshold}, \code{kit\_square\_iff}\\
+Maximal families & \code{Family.Maximal.cover\_iff}, \code{mse\_parity}\\
+Long rectangles & \code{mse\_value}, \code{best\_even}, \code{best\_odd}, \code{odd\_distinct}\\
+Short side through 14 & \code{width14\_value}, \code{mse\_width14}, \code{width14\_layout}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Paths are represented by lists of Boolean steps in reverse order.
+The bridge between graph recursion and the cardinality of a finite set
+of such words is proved in the formal development. In particular a
+family uses an edge when some member uses it. The witnesses for four
+edges of a cell could be four different paths. The tiling model verifies
+coverage and disjointness of actual dominoes. In Theorem~\ref{th:area}
+the existence and full-path assertions and Corollary~\ref{cor:best}
+are in the main audit. The uniqueness statement also follows directly
+from recovery of a valid placement from its open edges.
+
+The archived checks use Lean 4.36.0 and the locked Mathlib revision.
+The 11 audit groups contain 144 distinct targets, including auxiliary
+lemmas and an arithmetic test. This is a measure of audit coverage.
+The printed axiom lists use only \code{propext}, \code{Classical.choice}
+and \code{Quot.sound}. Replay used \code{leanchecker}, its paranoid
+variant, \code{lean4lean}, \code{con-leche}, \code{con-ron} and
+\code{nanoda\_bin}, plus a fresh replay. These tools have varying
+degrees of independence. For each group one exported proof was replaced
+by its own type. All six runs failed on the modified input. Some failures
+include panic diagnostics, and Nanoda stopped at an assertion. This
+negative test does not sample every theorem. The large width export
+was compared through end of file to the unmodified exporter.
+
+Widths 15--22 rely on the integer proof of Section~\ref{sec:finite}.
+The lightweight entry point is \code{python3 -I -B check/verify.py}.
+It checks the digest list, source correspondence, recorded statuses,
+physical lower bounds, induction inputs and polynomial tails. It trusts
+the stored leaf outcomes. The \code{full} argument invokes a C++20
+checker on every tree and avoids a new search. See
+\code{REPRODUCIBILITY.md} for a clean Lean run and external replay.
+Publication checks reused archived runs, supplemented by hashes,
+induction checks and sample replays.
+
+\subsection{Limitations and open problems}
+Two further results in the \repo{} use separate proofs. For
+\(m\ge20\) the classification of Theorem~\ref{th:tall} extends to
+\(n\ge4\min\{m-5,m-\lfloor m/320\rfloor+4\}\)
+by exact rational comparisons (register C05). For each fixed
+\(0<\lambda<\ph\), it holds when \(m\le\lambda\lfloor n/2\rfloor\)
+and \(n\) is sufficiently large (B21). Both statements assume even
+area and lie outside our formal coverage. Neither gives the general
+equality. For shorter side at least 23 below the explicit threshold,
+we lack an all-size argument. The profiles in Table~\ref{tab:except}
+are witnesses. The upper bounds allow all square-free graphs.
+No general argument forces an optimizing profile of this form or
+removes odd-area paths while preserving the maximum.
+
+\subsection{AI contribution disclosure}
+This report results from a user-directed computational research project.
+OpenAI Codex and additional AI agents performed literature searches,
+proposed constructions, developed mathematical arguments, wrote and
+tested search and certificate code, produced the Lean formalizations,
+conducted adversarial checks and prepared the manuscript. Human direction
+included setting the questions, priorities, verification requirements
+and authorization to release the report. No personal mathematical
+authorship, institutional affiliation, human expert certification or
+peer review is represented. Separate AI reviews and proof-checking
+software serve different functions. This report is cited by title.
+The extended project examined arithmetic tensor geometry and
+information-theoretic methods. None of the four main theorems depends
+on a preprint in arithmetic tensor geometry.

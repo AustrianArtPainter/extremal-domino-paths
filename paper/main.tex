@@ -1,0 +1,75 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.01in,headheight=15pt,headsep=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tikz,microtype}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{18384D}
+\definecolor{sea}{HTML}{00695C}
+\definecolor{aqua}{HTML}{CBEBE3}
+\definecolor{sky}{HTML}{D9E7F6}
+\definecolor{rust}{HTML}{A44219}
+\definecolor{sand}{HTML}{FBE5C3}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Extremal Monotone Paths in Domino Tilings and Square-Free Grids},
+ pdfauthor={},pdfsubject={Combinatorics research report, version 1.0.0}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.2em}
+\pagestyle{myheadings}
+\markright{\small\color{ink}Extremal monotone paths\hfill\textnormal{Research report \, / \, v1.0.0}\qquad}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\EE}{\mathsf E}
+\newcommand{\NN}{\mathsf N}
+\newcommand{\VV}{\mathsf V}
+\newcommand{\ph}{\varphi}
+\newcommand{\Ch}[2]{\binom{#1}{#2}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\repo}{\href{https://github.com/AustrianArtPainter/extremal-domino-paths/tree/v1.0.0}{project archive, v1.0.0}}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{sea}\small\bfseries COMBINATORICS\quad / \quad RESEARCH REPORT}
+\hfill{\small Version 1.0.0 \quad 16 December 2026}\par
+\vspace{1ex}\hrule height 0.7pt\vspace{2.1ex}
+\noindent{\color{ink}\LARGE\bfseries Extremal Monotone Paths in Domino Tilings\\[3pt]
+and Square-Free Grids\par}
+\vspace{1.3ex}
+\noindent{\large The square threshold, rigidity on long rectangles, and\\
+computer-assisted bounds through width 22\par}
+\vspace{2ex}
+\noindent{\small Project report issued without a personal byline.
+AI contributions and verification scope are detailed in Section~\ref{sec:reproduce}.}\par
+\begin{abstract}
+How many monotone paths can a domino tiling support?
+On a square of side \(2k\), a uniform orientation is optimal exactly when
+\(1\le k\le5\). Reorienting two rows gives \(18\,666\) paths on the
+\(12\times12\) square against the uniform count \(18\,564\), and gives a
+strict improvement for every \(k\ge6\). We prove that the optimum has
+order \(\ph^{4k}/\sqrt{k}\), where \(\ph\) is the golden ratio.
+For path families whose union contains no unit-square boundary, we
+characterize realizability by one tiling under inclusion-maximality
+using the parity of each path's area. For even-area rectangles of
+width \(m\le n\), the two optima agree if \(n+4\ge8m\) or \(m\le22\).
+We classify all maximizers in the first range. The square theorems,
+parity criterion, long-rectangle results and the range \(m\le14\)
+are formalized in Lean. Widths 15 through 22 use integer certificates
+and a polynomial argument for the infinite tail. The general equality
+remains open in this work.
+\end{abstract}
+\input{introduction}
+\input{squares}
+\input{parity}
+\input{long}
+\input{certificates}
+\input{reproduce}
+\appendix
+\input{odd}
+\input{appendix}
+\begingroup
+\small\raggedright
+\bibliographystyle{plain}
+\bibliography{references}
+\endgroup
+\end{document}

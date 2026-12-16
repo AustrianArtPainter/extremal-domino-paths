@@ -1,0 +1,551 @@
+{
+  "group": "Long",
+  "verified_utc": "2026-12-15T10:32:44.477+00:00",
+  "order": [
+    "v3_resume.Grid.Core",
+    "v3_resume.Grid.Cut",
+    "v3_resume.Grid.Strips",
+    "v3_resume.Grid.Branches",
+    "v3_resume.Grid.Opposite",
+    "v3_resume.Grid.ConvCore",
+    "v3_resume.Grid.Rough",
+    "v3_resume.Grid.ConvBound",
+    "v3_resume.Grid.OddNumbers",
+    "v3_resume.Grid.OddBase",
+    "v3_resume.Grid.OddLocal",
+    "v3_resume.Grid.OddSharper",
+    "v3_resume.Grid.OddInduction",
+    "v3_resume.Grid.OddFive",
+    "v3_resume.Grid.OddQ",
+    "v3_resume.Grid.OddCorner",
+    "v3_resume.Grid.OddFour",
+    "v3_resume.Grid.OddQFour",
+    "v3_resume.Grid.Potential",
+    "v3_resume.Grid.LongEven",
+    "v3_resume.Grid.Rigidity",
+    "v3_resume.Grid.Caps",
+    "v3_resume.Grid.OddEnds",
+    "v3_resume.Grid.Long",
+    "v3_resume.audits.Long"
+  ],
+  "axioms_by_target": {
+    "Grid.long_rectangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.old_long": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.tall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.odd_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.even_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.odd_rigid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.even_rigid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.odd_models": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.cap_rigid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.bound_of_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.odd_Q_strict4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.odd_induction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.odd_corner_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.Free.shift_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.Board.Free.shift_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.U_large4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.odd_aligned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exporter": {
+    "sha256": "747a4723b570fb5e293d91bec27bc11ab67dfb6cb6909923a426b83584eef5cc",
+    "bytes": 33258809,
+    "targets": [
+      "Grid.long_rectangle",
+      "Grid.old_long",
+      "Grid.tall",
+      "Grid.odd_value",
+      "Grid.even_value",
+      "Grid.Board.odd_rigid",
+      "Grid.Board.even_rigid",
+      "Grid.odd_models",
+      "Grid.Board.cap_rigid",
+      "Grid.Board.bound_of_gap",
+      "Grid.Board.odd_Q_strict4",
+      "Grid.Board.odd_induction",
+      "Grid.Board.odd_corner_three",
+      "Grid.Board.Free.shift_odd",
+      "Grid.Board.Free.shift_even",
+      "Grid.U_large4",
+      "Grid.odd_aligned"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "negative_sha256": "636cedb6796d0c737b6eaa545702a5d7d422f1d71891bde471e64b811d9d9130",
+    "mutation": {
+      "line": 575288,
+      "target": "Grid.long_rectangle",
+      "original": 538455,
+      "invalid": 538265
+    },
+    "rows": {
+      "meta": 1,
+      "in": 32462,
+      "il": 76,
+      "ie": 54420,
+      "const": 7989,
+      "forallE": 31446,
+      "bvar": 91,
+      "app": 519030,
+      "inductive": 261,
+      "def": 1693,
+      "thm": 3462,
+      "axiom": 3,
+      "quot": 4,
+      "opaque": 2
+    }
+  },
+  "commands": [
+    {
+      "id": "host",
+      "utc": "2026-12-15T10:29:46.674+00:00",
+      "ended": "2026-12-15T10:29:46.695+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ca2316c5cc0223769928e339efe84f91c86033da50faee01b8246616230d95da"
+    },
+    {
+      "id": "lean",
+      "utc": "2026-12-15T10:29:46.696+00:00",
+      "ended": "2026-12-15T10:29:46.735+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ec3c7d48b6d993aa1b65e568d2f92a8c3a7309831f7cc90ae93938afb45cfb75"
+    },
+    {
+      "id": "lake",
+      "utc": "2026-12-15T10:29:46.735+00:00",
+      "ended": "2026-12-15T10:29:46.775+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "8c62ce15e83418b092c8f6a95b63dda816652ca483a9052d458cf85fbd21023d"
+    },
+    {
+      "id": "mathlib",
+      "utc": "2026-12-15T10:29:46.775+00:00",
+      "ended": "2026-12-15T10:29:46.796+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "3d006877f3a4ba74e3d140cf9b43f17d3f50f957bdcb7c349d93d374cd25adc9"
+    },
+    {
+      "id": "prefix",
+      "utc": "2026-12-15T10:29:46.796+00:00",
+      "ended": "2026-12-15T10:29:46.834+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "6210b26202b5acc6f434f659f410b4880b01f0d843eccf59a9c14fde862885e1"
+    },
+    {
+      "id": "path",
+      "utc": "2026-12-15T10:29:46.863+00:00",
+      "ended": "2026-12-15T10:29:47.639+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "7022bf960e3c39f472d00a002af9d81011feead9c9719191abc1e997550b9018"
+    },
+    {
+      "id": "build-v3_resume.Grid.Core",
+      "utc": "2026-12-15T10:29:47.639+00:00",
+      "ended": "2026-12-15T10:29:49.434+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Cut",
+      "utc": "2026-12-15T10:29:49.434+00:00",
+      "ended": "2026-12-15T10:29:51.341+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Strips",
+      "utc": "2026-12-15T10:29:51.342+00:00",
+      "ended": "2026-12-15T10:29:53.198+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Branches",
+      "utc": "2026-12-15T10:29:53.198+00:00",
+      "ended": "2026-12-15T10:29:54.793+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Opposite",
+      "utc": "2026-12-15T10:29:54.793+00:00",
+      "ended": "2026-12-15T10:29:56.863+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.ConvCore",
+      "utc": "2026-12-15T10:29:56.864+00:00",
+      "ended": "2026-12-15T10:29:58.663+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Rough",
+      "utc": "2026-12-15T10:29:58.663+00:00",
+      "ended": "2026-12-15T10:30:00.298+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.ConvBound",
+      "utc": "2026-12-15T10:30:00.299+00:00",
+      "ended": "2026-12-15T10:30:02.055+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddNumbers",
+      "utc": "2026-12-15T10:30:02.055+00:00",
+      "ended": "2026-12-15T10:30:04.008+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddBase",
+      "utc": "2026-12-15T10:30:04.010+00:00",
+      "ended": "2026-12-15T10:30:05.705+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddLocal",
+      "utc": "2026-12-15T10:30:05.706+00:00",
+      "ended": "2026-12-15T10:30:07.775+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddSharper",
+      "utc": "2026-12-15T10:30:07.775+00:00",
+      "ended": "2026-12-15T10:30:09.908+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddInduction",
+      "utc": "2026-12-15T10:30:09.909+00:00",
+      "ended": "2026-12-15T10:30:12.141+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddFive",
+      "utc": "2026-12-15T10:30:12.142+00:00",
+      "ended": "2026-12-15T10:30:14.261+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddQ",
+      "utc": "2026-12-15T10:30:14.262+00:00",
+      "ended": "2026-12-15T10:30:15.847+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddCorner",
+      "utc": "2026-12-15T10:30:15.848+00:00",
+      "ended": "2026-12-15T10:30:17.430+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddFour",
+      "utc": "2026-12-15T10:30:17.431+00:00",
+      "ended": "2026-12-15T10:30:19.341+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddQFour",
+      "utc": "2026-12-15T10:30:19.342+00:00",
+      "ended": "2026-12-15T10:30:21.033+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Potential",
+      "utc": "2026-12-15T10:30:21.033+00:00",
+      "ended": "2026-12-15T10:30:22.720+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.LongEven",
+      "utc": "2026-12-15T10:30:22.720+00:00",
+      "ended": "2026-12-15T10:30:24.521+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Rigidity",
+      "utc": "2026-12-15T10:30:24.521+00:00",
+      "ended": "2026-12-15T10:30:26.654+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Caps",
+      "utc": "2026-12-15T10:30:26.656+00:00",
+      "ended": "2026-12-15T10:30:28.467+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.OddEnds",
+      "utc": "2026-12-15T10:30:28.467+00:00",
+      "ended": "2026-12-15T10:30:30.107+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Long",
+      "utc": "2026-12-15T10:30:30.108+00:00",
+      "ended": "2026-12-15T10:30:31.711+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.audits.Long",
+      "utc": "2026-12-15T10:30:31.711+00:00",
+      "ended": "2026-12-15T10:30:33.242+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "7fe04756f31721115c6258dff98ea709b061a50495094208eed4dd527829c28a"
+    },
+    {
+      "id": "export",
+      "utc": "2026-12-15T10:30:33.261+00:00",
+      "ended": "2026-12-15T10:30:36.045+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "accept-leanchecker",
+      "utc": "2026-12-15T10:30:36.879+00:00",
+      "ended": "2026-12-15T10:30:40.739+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-leanchecker-paranoid",
+      "utc": "2026-12-15T10:30:40.739+00:00",
+      "ended": "2026-12-15T10:30:45.240+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-lean4lean",
+      "utc": "2026-12-15T10:30:45.241+00:00",
+      "ended": "2026-12-15T10:30:51.200+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "9d85ee5dc545b1a79a18fa482d08a3b73364afbe95857684f344b654a2ce08d5"
+    },
+    {
+      "id": "accept-con-leche",
+      "utc": "2026-12-15T10:30:51.200+00:00",
+      "ended": "2026-12-15T10:30:53.665+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "3b1fdb56ca5e94643c0f97e1d15b3dfb606ef77e14bd80a6373a8c4873aa8e09"
+    },
+    {
+      "id": "accept-con-ron",
+      "utc": "2026-12-15T10:30:53.666+00:00",
+      "ended": "2026-12-15T10:30:56.882+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "9283e215ac876b90050c14ad7986f1ec465aa0e99285619e57eb78e1dbc48c6b"
+    },
+    {
+      "id": "accept-nanoda_bin",
+      "utc": "2026-12-15T10:30:56.882+00:00",
+      "ended": "2026-12-15T10:30:57.867+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "reject-leanchecker",
+      "utc": "2026-12-15T10:30:57.868+00:00",
+      "ended": "2026-12-15T10:31:01.774+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "ff7ac13aa591e3cda7259bee55aed9cc039be26efb8c473f599a64b8b367edd4"
+    },
+    {
+      "id": "reject-leanchecker-paranoid",
+      "utc": "2026-12-15T10:31:01.774+00:00",
+      "ended": "2026-12-15T10:31:06.333+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "9aea38eed0bf227a6e85338e379dfbdd9fe66cfe5f10ecf11ece06a091e70153"
+    },
+    {
+      "id": "reject-lean4lean",
+      "utc": "2026-12-15T10:31:06.334+00:00",
+      "ended": "2026-12-15T10:31:11.932+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "058014362b48a21b536e3df4c3970e519f7bcdaab52a1b2360052b9c44249c74"
+    },
+    {
+      "id": "reject-con-leche",
+      "utc": "2026-12-15T10:31:11.933+00:00",
+      "ended": "2026-12-15T10:31:14.194+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "2dc7acb2114da8f364ce24a5aa6b861e0e9335ebb778e90dc04e29cebeee0057"
+    },
+    {
+      "id": "reject-con-ron",
+      "utc": "2026-12-15T10:31:14.194+00:00",
+      "ended": "2026-12-15T10:31:16.973+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "33af359ebdab7620971017c3db3cb52357bef5463600790999062d6613ec7247"
+    },
+    {
+      "id": "reject-nanoda_bin",
+      "utc": "2026-12-15T10:31:16.973+00:00",
+      "ended": "2026-12-15T10:31:17.848+00:00",
+      "status": 101,
+      "expected": "reject",
+      "log_sha256": "a53716c9da763f7546e8950fccd7175db9cfc9bbee641c0dd58d51b15b12338c"
+    },
+    {
+      "id": "fresh",
+      "utc": "2026-12-15T10:31:17.875+00:00",
+      "ended": "2026-12-15T10:32:44.472+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b76c7ff7a00885278f135ee72de1495fbb2891b1ca5384020149c73d038534d3"
+    }
+  ],
+  "versions": {
+    "utc": "2026-12-15T10:29:46.674+00:00",
+    "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "system": "Darwin 25.4.0 arm64",
+    "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lake": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "tools": {
+      "lean": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
+      "lake": "a0e516de0ba03a26cb90c80f06666022ef9de3f0943f8b26e9b902d229b43ebe",
+      "leanexport": "f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897",
+      "leanchecker": "30ef5b70a29002c8835d6a44979876daad8c75380b7a95c05720750f403a0092",
+      "leanchecker-paranoid": "668a0fbbd98996db5b1ef210386baf2304ad37562893625e105810e531b5c481",
+      "lean4lean": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "con-leche": "58dec62973c706787b42834f720f00b969f9862948bfc2b7ae6582e5fcb36c63",
+      "con-ron": "7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3",
+      "nanoda_bin": "85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c"
+    }
+  },
+  "original_driver_hash": "047c4620fb53203f14bd2b85b7302ba27df59da3da3b85ea4235464a0119e15e"
+}

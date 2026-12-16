@@ -1,0 +1,481 @@
+{
+  "group": "Kit",
+  "verified_utc": "2026-12-15T11:50:14.628+00:00",
+  "order": [
+    "v3_resume.Grid.Core",
+    "v3_resume.Grid.Steps",
+    "v3_resume.Grid.Paths",
+    "v3_resume.Grid.Cut",
+    "v3_resume.Grid.Strips",
+    "v3_resume.Grid.Branches",
+    "v3_resume.Grid.Opposite",
+    "v3_resume.Grid.ConvCore",
+    "v3_resume.Grid.Rough",
+    "v3_resume.Grid.ConvBound",
+    "v3_resume.Grid.Potential",
+    "v3_resume.Grid.LongEven",
+    "v3_resume.Grid.Rigidity",
+    "v3_resume.Grid.Layout",
+    "v3_resume.Grid.Threshold",
+    "v3_resume.Grid.Weights",
+    "v3_resume.Grid.Flux",
+    "v3_resume.Grid.Energy",
+    "v3_resume.Grid.Nash",
+    "v3_resume.Grid.Upper",
+    "v3_resume.Grid.Wedge",
+    "v3_resume.Grid.FibBound",
+    "v3_resume.Grid.Growth",
+    "v3_resume.Grid.Liu",
+    "v3_resume.Grid.Kit",
+    "v3_resume.audits.Kit"
+  ],
+  "axioms_by_target": {
+    "Grid.kit_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.kit_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.uniform_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grid.allU_same": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "exporter": {
+    "sha256": "31515589caa535724ed674dd8fb17267a0fda30d8ef12d142a20cd4c180d6d74",
+    "bytes": 23401875,
+    "targets": [
+      "Grid.kit_false",
+      "Grid.kit_strict",
+      "Grid.uniform_square",
+      "Grid.allU_same"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "negative_sha256": "e5945f6483a5fd6e6ea49a953540803fbc2aacaff21ac59739c57000e4c3a204",
+    "mutation": {
+      "line": 449373,
+      "target": "Grid.kit_false",
+      "original": 411747,
+      "invalid": 411613
+    },
+    "rows": {
+      "meta": 1,
+      "in": 32629,
+      "ie": 42213,
+      "il": 78,
+      "const": 7604,
+      "forallE": 28996,
+      "bvar": 54,
+      "app": 334567,
+      "inductive": 275,
+      "def": 1752,
+      "quot": 4,
+      "thm": 2916,
+      "axiom": 3,
+      "opaque": 2
+    }
+  },
+  "commands": [
+    {
+      "id": "host",
+      "utc": "2026-12-15T11:45:50.228+00:00",
+      "ended": "2026-12-15T11:45:50.234+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ca2316c5cc0223769928e339efe84f91c86033da50faee01b8246616230d95da"
+    },
+    {
+      "id": "lean",
+      "utc": "2026-12-15T11:45:50.234+00:00",
+      "ended": "2026-12-15T11:45:50.273+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "ec3c7d48b6d993aa1b65e568d2f92a8c3a7309831f7cc90ae93938afb45cfb75"
+    },
+    {
+      "id": "lake",
+      "utc": "2026-12-15T11:45:50.274+00:00",
+      "ended": "2026-12-15T11:45:50.313+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "8c62ce15e83418b092c8f6a95b63dda816652ca483a9052d458cf85fbd21023d"
+    },
+    {
+      "id": "mathlib",
+      "utc": "2026-12-15T11:45:50.313+00:00",
+      "ended": "2026-12-15T11:45:50.333+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "3d006877f3a4ba74e3d140cf9b43f17d3f50f957bdcb7c349d93d374cd25adc9"
+    },
+    {
+      "id": "prefix",
+      "utc": "2026-12-15T11:45:50.334+00:00",
+      "ended": "2026-12-15T11:45:50.374+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "6210b26202b5acc6f434f659f410b4880b01f0d843eccf59a9c14fde862885e1"
+    },
+    {
+      "id": "path",
+      "utc": "2026-12-15T11:45:50.407+00:00",
+      "ended": "2026-12-15T11:45:51.331+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "0aa0525f5462f642472307c033eb83abc23f8bf92625e0a6ec7515f3ebd31e1a"
+    },
+    {
+      "id": "build-v3_resume.Grid.Core",
+      "utc": "2026-12-15T11:45:51.331+00:00",
+      "ended": "2026-12-15T11:45:53.442+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Steps",
+      "utc": "2026-12-15T11:45:53.443+00:00",
+      "ended": "2026-12-15T11:45:55.348+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Paths",
+      "utc": "2026-12-15T11:45:55.348+00:00",
+      "ended": "2026-12-15T11:45:57.193+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Cut",
+      "utc": "2026-12-15T11:45:57.194+00:00",
+      "ended": "2026-12-15T11:45:59.296+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Strips",
+      "utc": "2026-12-15T11:45:59.296+00:00",
+      "ended": "2026-12-15T11:46:01.508+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Branches",
+      "utc": "2026-12-15T11:46:01.509+00:00",
+      "ended": "2026-12-15T11:46:03.685+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Opposite",
+      "utc": "2026-12-15T11:46:03.685+00:00",
+      "ended": "2026-12-15T11:46:05.690+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.ConvCore",
+      "utc": "2026-12-15T11:46:05.691+00:00",
+      "ended": "2026-12-15T11:46:07.750+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Rough",
+      "utc": "2026-12-15T11:46:07.751+00:00",
+      "ended": "2026-12-15T11:46:09.920+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.ConvBound",
+      "utc": "2026-12-15T11:46:09.920+00:00",
+      "ended": "2026-12-15T11:46:12.042+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Potential",
+      "utc": "2026-12-15T11:46:12.043+00:00",
+      "ended": "2026-12-15T11:46:14.045+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.LongEven",
+      "utc": "2026-12-15T11:46:14.045+00:00",
+      "ended": "2026-12-15T11:46:16.218+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Rigidity",
+      "utc": "2026-12-15T11:46:16.218+00:00",
+      "ended": "2026-12-15T11:46:19.037+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Layout",
+      "utc": "2026-12-15T11:46:19.038+00:00",
+      "ended": "2026-12-15T11:46:21.087+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Threshold",
+      "utc": "2026-12-15T11:46:21.087+00:00",
+      "ended": "2026-12-15T11:46:23.696+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Weights",
+      "utc": "2026-12-15T11:46:23.696+00:00",
+      "ended": "2026-12-15T11:46:28.703+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Flux",
+      "utc": "2026-12-15T11:46:28.703+00:00",
+      "ended": "2026-12-15T11:46:31.261+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Energy",
+      "utc": "2026-12-15T11:46:31.262+00:00",
+      "ended": "2026-12-15T11:46:33.795+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Nash",
+      "utc": "2026-12-15T11:46:33.796+00:00",
+      "ended": "2026-12-15T11:46:36.270+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Upper",
+      "utc": "2026-12-15T11:46:36.270+00:00",
+      "ended": "2026-12-15T11:46:38.598+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Wedge",
+      "utc": "2026-12-15T11:46:38.598+00:00",
+      "ended": "2026-12-15T11:46:41.010+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.FibBound",
+      "utc": "2026-12-15T11:46:41.011+00:00",
+      "ended": "2026-12-15T11:46:43.745+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Growth",
+      "utc": "2026-12-15T11:46:43.746+00:00",
+      "ended": "2026-12-15T11:46:46.217+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Liu",
+      "utc": "2026-12-15T11:46:46.218+00:00",
+      "ended": "2026-12-15T11:46:48.480+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.Grid.Kit",
+      "utc": "2026-12-15T11:46:48.481+00:00",
+      "ended": "2026-12-15T11:46:50.749+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "build-v3_resume.audits.Kit",
+      "utc": "2026-12-15T11:46:50.749+00:00",
+      "ended": "2026-12-15T11:46:52.819+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "58674edfe8dd1df68ed685a898be1762c63dee979c2b8a4efb50923d910725f8"
+    },
+    {
+      "id": "export",
+      "utc": "2026-12-15T11:46:52.842+00:00",
+      "ended": "2026-12-15T11:46:55.557+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "accept-leanchecker",
+      "utc": "2026-12-15T11:46:56.222+00:00",
+      "ended": "2026-12-15T11:46:57.900+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-leanchecker-paranoid",
+      "utc": "2026-12-15T11:46:57.900+00:00",
+      "ended": "2026-12-15T11:46:59.997+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "id": "accept-lean4lean",
+      "utc": "2026-12-15T11:46:59.997+00:00",
+      "ended": "2026-12-15T11:47:02.102+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "9f5fb6ec69d96e59241dca851f1bc505bfaa6ab10c26b253b0b0dc8ff5a4ae1b"
+    },
+    {
+      "id": "accept-con-leche",
+      "utc": "2026-12-15T11:47:02.102+00:00",
+      "ended": "2026-12-15T11:47:03.992+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "c6542d5358319ca37042467aea84661995e2dde69f39ea7973f5db585c527ca3"
+    },
+    {
+      "id": "accept-con-ron",
+      "utc": "2026-12-15T11:47:03.992+00:00",
+      "ended": "2026-12-15T11:47:05.940+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "b9b5512043a3499361171ce4c56661d55b1573754ad641b6102caed572cc0c77"
+    },
+    {
+      "id": "accept-nanoda_bin",
+      "utc": "2026-12-15T11:47:05.940+00:00",
+      "ended": "2026-12-15T11:47:06.341+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "reject-leanchecker",
+      "utc": "2026-12-15T11:47:06.342+00:00",
+      "ended": "2026-12-15T11:47:08.023+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "7d1335945f75e91ec85c4b82265651bbc9b24238fb09819f090e7f6d4c95ca10"
+    },
+    {
+      "id": "reject-leanchecker-paranoid",
+      "utc": "2026-12-15T11:47:08.024+00:00",
+      "ended": "2026-12-15T11:47:10.287+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "7d1335945f75e91ec85c4b82265651bbc9b24238fb09819f090e7f6d4c95ca10"
+    },
+    {
+      "id": "reject-lean4lean",
+      "utc": "2026-12-15T11:47:10.287+00:00",
+      "ended": "2026-12-15T11:47:12.559+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "486fe239715464a15692769a7b8c9d31dcf7bdd1ee8e67e99068152a34dc9422"
+    },
+    {
+      "id": "reject-con-leche",
+      "utc": "2026-12-15T11:47:12.559+00:00",
+      "ended": "2026-12-15T11:47:14.818+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "c963d506a8ae4c6e164c106ec25c8dc855caa5461d1415c610c9bca60936dac1"
+    },
+    {
+      "id": "reject-con-ron",
+      "utc": "2026-12-15T11:47:14.818+00:00",
+      "ended": "2026-12-15T11:47:16.942+00:00",
+      "status": 1,
+      "expected": "reject",
+      "log_sha256": "b71f3faa6c771c2c429cef27ff00eeecddaac48cebe0b641fa9da7c07f97e0fd"
+    },
+    {
+      "id": "reject-nanoda_bin",
+      "utc": "2026-12-15T11:47:16.942+00:00",
+      "ended": "2026-12-15T11:47:17.513+00:00",
+      "status": 101,
+      "expected": "reject",
+      "log_sha256": "5f44a205246883d4aa14d05d29c742f9ae4f598b19df8fb88e325a13908a568d"
+    },
+    {
+      "id": "fresh",
+      "utc": "2026-12-15T11:47:17.536+00:00",
+      "ended": "2026-12-15T11:50:14.620+00:00",
+      "status": 0,
+      "expected": "accept",
+      "log_sha256": "262c7a4a69d1351e319fc459bd2b34e44ae18b0ee13c9a8dda30fa87669205d3"
+    }
+  ],
+  "versions": {
+    "utc": "2026-12-15T11:45:50.227+00:00",
+    "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "system": "Darwin 25.4.0 arm64",
+    "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lake": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "tools": {
+      "lean": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
+      "lake": "a0e516de0ba03a26cb90c80f06666022ef9de3f0943f8b26e9b902d229b43ebe",
+      "leanexport": "f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897",
+      "leanchecker": "30ef5b70a29002c8835d6a44979876daad8c75380b7a95c05720750f403a0092",
+      "leanchecker-paranoid": "668a0fbbd98996db5b1ef210386baf2304ad37562893625e105810e531b5c481",
+      "lean4lean": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "con-leche": "58dec62973c706787b42834f720f00b969f9862948bfc2b7ae6582e5fcb36c63",
+      "con-ron": "7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3",
+      "nanoda_bin": "85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c"
+    }
+  },
+  "original_driver_hash": "4459ae27f8eadb93aec8a46e2801f50991297a8e9c4b50931c65db566f8ba175"
+}
